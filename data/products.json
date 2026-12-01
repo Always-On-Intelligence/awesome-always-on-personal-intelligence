@@ -524,6 +524,21 @@
     ]
   },
   {
+    "id": "nanomuse",
+    "series": "nanoMuse",
+    "section": "products-digital",
+    "title": "nanoMuse",
+    "org": "nano-muse",
+    "links": {
+      "website": "https://nanomuse.cn/"
+    },
+    "tags": [
+      "L1"
+    ],
+    "sources": [],
+    "checked": "2026-12-01"
+  },
+  {
     "id": "now-nudge",
     "series": "Galaxy AI",
     "section": "products-digital",
