@@ -11,7 +11,7 @@
 
 <p>
   <a href="https://doi.org/10.20944/preprints202611.0793.v1"><img src="assets/badges/header-doi.svg" height="18" alt="DOI 10.20944/preprints202611.0793.v1"/></a>
-  <img src="assets/badges/header-papers.svg" height="18" alt="942 papers"/>
+  <img src="assets/badges/header-papers.svg" height="18" alt="953 papers"/>
   <a href="LICENSE"><img src="assets/badges/header-license.svg" height="18" alt="MIT License"/></a>
   <a href="https://github.com/Always-On-Intelligence/awesome-always-on-personal-intelligence/stargazers"><img src="https://img.shields.io/github/stars/Always-On-Intelligence/awesome-always-on-personal-intelligence?style=social" height="18" alt="GitHub stars"/></a>
 </p>
@@ -591,7 +591,7 @@ Memory keeps what the assistant learns about the user and hands it back when a d
 - DPPM: Dual-Path Parametric Memory for Personalized Language Models. [![arXiv 2026][b-outline-arxiv-2026]](https://arxiv.org/abs/2610.11776)
 - Instant Weight-Space Consolidation for Long-Term Memory in LLMs. [![arXiv 2026][b-outline-arxiv-2026]](https://arxiv.org/abs/2611.20759)
 - ProTTT: Learning to Learn Semantic User Memory with Test-Time Training. [![arXiv 2026][b-outline-arxiv-2026]](https://arxiv.org/abs/2609.32564)
-- Route to Remember: Adaptive Memory Selection for LLM Agents. [![arXiv 2026][b-outline-arxiv-2026]](https://arxiv.org/abs/2611.05636)
+- Route to Remember: Adaptive Memory Selection for LLM Agents. [![NeurIPS Workshop 2026][b-gold-neurips-workshop-2026]](https://arxiv.org/abs/2611.05636)
 - MEMORYLLM: Towards Self-Updatable Large Language Models. [![arXiv 2024][b-outline-arxiv-2024]](https://arxiv.org/abs/2402.04624) [![Code][b-link-code-github]](https://github.com/wangyu-ustc/MemoryLLM)
 
 ##### The choice of a storage architecture
@@ -644,6 +644,7 @@ Memory keeps what the assistant learns about the user and hands it back when a d
 - Learning What to Ask for Tomorrow: Active Preference Acquisition for Long-Term Personalized Web Agents. [![arXiv 2026][b-outline-arxiv-2026]](https://arxiv.org/abs/2610.31107)
 - Not Yet in the Profile: Uncertainty-Aware Dynamic User Profiling by Learning from Future Interactions. [![arXiv 2026][b-outline-arxiv-2026]](https://arxiv.org/abs/2611.11204) ![S→M][b-rose-s-to-m] ![M→A][b-blue-m-to-a]
 - ProV-Mem: Proactive Memory for Streaming Video Question Answering. [![arXiv 2026][b-outline-arxiv-2026]](https://arxiv.org/abs/2610.23998)
+- Situated Memory for Future Agent Decisions: Roles, Value, and Feedback. [![arXiv 2026][b-outline-arxiv-2026]](https://arxiv.org/abs/2611.37601) ![M→A][b-blue-m-to-a] ![A→M][b-rose-a-to-m]
 - SLICE-Mem: Salience-Gated Lightweight Information Curation for Efficient LLM Agent Memory. [![arXiv 2026][b-outline-arxiv-2026]](https://arxiv.org/abs/2610.33015)
 - What should AI forget? A design and taxonomy for negative space governance in AI memory. [![arXiv 2026][b-outline-arxiv-2026]](https://arxiv.org/abs/2610.27607)
 - When Routine Chats Turn Toxic: Unintended Long-Term State Poisoning in Personalized Agents. [![arXiv 2026][b-outline-arxiv-2026]](https://arxiv.org/abs/2605.06731)
@@ -669,6 +670,7 @@ Memory keeps what the assistant learns about the user and hands it back when a d
 - Have I Scene This Before? Spatially Grounded Conversational Memory for Complex Queries in Egocentric Assistants. [![arXiv 2026][b-outline-arxiv-2026]](https://arxiv.org/abs/2610.05526) ![S→M][b-rose-s-to-m] ![M→A][b-blue-m-to-a]
 - Infini Memory: Maintainable Topic Documents for Long-Term LLM Agent Memory. [![arXiv 2026][b-outline-arxiv-2026]](https://arxiv.org/abs/2606.10677) ![S→M][b-rose-s-to-m]
 - Is it my preference? Role Grounding Attack against Agent's Memory via Social Interaction. [![arXiv 2026][b-outline-arxiv-2026]](https://arxiv.org/abs/2610.38209) ![S→M][b-rose-s-to-m] ![M→A][b-blue-m-to-a]
+- MemTab: An Efficient Memory Chunking and Indexing Method Based on Position-Space Combinatorial Optimization. [![arXiv 2026][b-outline-arxiv-2026]](https://arxiv.org/abs/2611.37442) [![Code][b-link-code-github]](https://github.com/ZJU-LLMs/MemTab)
 - MIRIX-2.0: Multi-Agent Memory System. [![arXiv 2026][b-outline-arxiv-2026]](https://arxiv.org/abs/2611.12068) [![Code][b-link-code-github]](https://github.com/Mirix-AI/MIRIX) ![M→A][b-blue-m-to-a]
 - PERSIST: Who-What-When Memory Across Sessions for Full-Duplex Spoken Dialogue. [![arXiv 2026][b-outline-arxiv-2026]](https://arxiv.org/abs/2610.07725)
 - Personalizing LLM Agent Memory Using Biometrics. [![arXiv 2026][b-outline-arxiv-2026]](https://arxiv.org/abs/2609.08558)
@@ -698,7 +700,7 @@ Memory keeps what the assistant learns about the user and hands it back when a d
 - FlexA-Mem: Budget-Adaptive Agentic Memory for LLM Agents. [![arXiv 2026][b-outline-arxiv-2026]](https://arxiv.org/abs/2610.33274) [![Code][b-link-code-github]](https://github.com/WujiangXu/Flex-Amem)
 - HERO: Human-profile Enhanced Retrieval Optimization Framework for Long-term Agent Memory. [![arXiv 2026][b-outline-arxiv-2026]](https://arxiv.org/abs/2608.22310)
 - InferScale: GPU-Native KV Injection for Personalized LLM Serving. [![arXiv 2026][b-outline-arxiv-2026]](https://arxiv.org/abs/2607.27090)
-- Jetriever: Shifting Agent Memory Retrieval from Similarity to Utility. [![arXiv 2026][b-outline-arxiv-2026]](https://arxiv.org/abs/2611.21478) ![M→A][b-blue-m-to-a]
+- Jetriever: Shifting Agent Memory Retrieval from Similarity to Utility. [![arXiv 2026][b-outline-arxiv-2026]](https://arxiv.org/abs/2611.21478) [![Code][b-link-code-github]](https://github.com/imlrz/Jetriever) ![M→A][b-blue-m-to-a]
 - KITE: Retrieval as a Decision Procedure for Long-Term Conversational Memory. [![arXiv 2026][b-outline-arxiv-2026]](https://arxiv.org/abs/2610.41521) [![Code][b-link-code-github]](https://github.com/memoket/memoket-kite)
 - Learning from Others, Acting for You: Cross-User Memory Sharing for LLM Agents. [![arXiv 2026][b-outline-arxiv-2026]](https://arxiv.org/abs/2609.32511) ![M→A][b-blue-m-to-a]
 - LINE Conversation History Retrieval for Personal Memory RAG: Evaluating Search Representations and Hybrid Retrieval. [![arXiv 2026][b-outline-arxiv-2026]](https://arxiv.org/abs/2608.27809)
@@ -724,6 +726,7 @@ Memory keeps what the assistant learns about the user and hands it back when a d
 
 ##### Delivery
 
+- AskWearables: Computed, Minimum-Necessary Context for AI Agents over Personal Wearable Data. [![arXiv 2026][b-outline-arxiv-2026]](https://arxiv.org/abs/2611.36646) ![M→A][b-blue-m-to-a]
 - Memory That Looks Forward: A Zero-Inference Prospective Term for Personal Memory Retrieval. [![arXiv 2026][b-outline-arxiv-2026]](https://arxiv.org/abs/2609.22091) [![Code][b-link-code-github]](https://github.com/Groffitti/memory-that-looks-forward) ![M→A][b-blue-m-to-a]
 - Remember When It Matters: Proactive Memory Agent for Long-Horizon Agents. [![arXiv 2026][b-outline-arxiv-2026]](https://arxiv.org/abs/2607.08716)
 - Who Schedules Agent Memory? A Sidecar Approach to Long-Horizon Tasks. [![arXiv 2026][b-outline-arxiv-2026]](https://arxiv.org/abs/2611.00779) ![M→A][b-blue-m-to-a]
@@ -744,6 +747,7 @@ Memory keeps what the assistant learns about the user and hands it back when a d
 - Memory Beyond Recall: A Dual-Process Cognitive Memory System for Self-Evolving LLM Agents. [![arXiv 2026][b-outline-arxiv-2026]](https://arxiv.org/abs/2606.09483)
 - MemQ: Integrating Q-Learning into Self-Evolving Memory Agents over Provenance DAGs. [![arXiv 2026][b-outline-arxiv-2026]](https://arxiv.org/abs/2605.08374) [![Code][b-link-code-github]](https://github.com/jwliao-ai/MemQ) ![A→M][b-rose-a-to-m]
 - PhysMem: Scaling Test-Time Memory for Embodied Physical Reasoning. [![arXiv 2026][b-outline-arxiv-2026]](https://arxiv.org/abs/2602.20323)
+- PREP: Predictive Polymorphic Memory for Long-form Egocentric Videos. [![arXiv 2026][b-outline-arxiv-2026]](https://arxiv.org/abs/2611.37686) ![S→M][b-rose-s-to-m]
 - Useful Memories Become Faulty When Continuously Updated by LLMs. [![arXiv 2026][b-outline-arxiv-2026]](https://arxiv.org/abs/2605.12978)
 - Agent Workflow Memory. [![ICML 2025][b-gold-icml-2025]](https://arxiv.org/abs/2409.07429) [![Code][b-link-code-github]](https://github.com/zorazrw/agent-workflow-memory)
 - Mobile-Agent-E: Self-Evolving Mobile Assistant for Complex Tasks. [![arXiv 2025][b-outline-arxiv-2025]](https://arxiv.org/abs/2501.11733) ![A→S][b-sage-a-to-s]
@@ -782,6 +786,7 @@ Memory keeps what the assistant learns about the user and hands it back when a d
 - Learning Personalized Memory Gating from Delayed One-Sided Feedback. [![arXiv 2026][b-outline-arxiv-2026]](https://arxiv.org/abs/2610.23812) ![A→M][b-rose-a-to-m]
 - Learning What to Share and What to Personalize: Hierarchical Strategy Co-Evolution for Agent Memory. [![EMNLP 2026][b-gold-emnlp-2026]](https://arxiv.org/abs/2608.25329) ![A→M][b-rose-a-to-m]
 - MemLife: Curating and Reasoning over Long-Term Egocentric Video Memories. [![arXiv 2026][b-outline-arxiv-2026]](https://arxiv.org/abs/2609.40195) ![S→M][b-rose-s-to-m] ![M→A][b-blue-m-to-a]
+- MemRSI: Learning Self-Improving Memory Agents via Recursive Policy-Harness Evolution. [![arXiv 2026][b-outline-arxiv-2026]](https://arxiv.org/abs/2611.36706) ![S→M][b-rose-s-to-m]
 - MemSkill: Learning and Evolving Memory Skills for Self-Evolving Agents. [![NeurIPS 2026][b-gold-neurips-2026]](https://arxiv.org/abs/2602.02474) [![Code][b-link-code-github]](https://github.com/ViktorAxelsen/MemSkill)
 - MemSteer: Turning User Histories into Supervision for Agent Memory Optimization. [![arXiv 2026][b-outline-arxiv-2026]](https://arxiv.org/abs/2610.39276)
 - Personalized Memory Rubrics: Learning What to Remember per User via Rubric-Guided Credit Assignment. [![arXiv 2026][b-outline-arxiv-2026]](https://arxiv.org/abs/2611.14017) ![M→A][b-blue-m-to-a]
@@ -837,7 +842,7 @@ Memory keeps what the assistant learns about the user and hands it back when a d
 - MIRAGE: How Conversation State Shapes Historical Evidence Use in Multimodal Personal Agents. [![ACM MM 2026][b-gold-acm-mm-2026]](https://arxiv.org/abs/2609.19059)
 - MOSAIC: An Omni-Modal Benchmark for Long-Term Memory and Cross-Modal Reasoning in Conversational Agents. [![arXiv 2026][b-outline-arxiv-2026]](https://arxiv.org/abs/2610.29249)
 - VoiceLongMemEval: Do Assistants Remember How You Sounded? [![arXiv 2026][b-outline-arxiv-2026]](https://arxiv.org/abs/2609.00570)
-- What Moves a LoCoMo Score? Memory Context, Answer Prompts and Judges. [![arXiv 2026][b-outline-arxiv-2026]](https://arxiv.org/abs/2611.19199)
+- What Moves a LoCoMo Score? Memory Context, Answer Prompts and Judges. [![arXiv 2026][b-outline-arxiv-2026]](https://arxiv.org/abs/2611.19199) [![Code][b-link-code-github]](https://github.com/becos-ai/locomo-results)
 - Will My Assistant Remember My Allergy? What Personal LLM Assistants Forget When Conversation Memory Is Compressed. [![arXiv 2026][b-outline-arxiv-2026]](https://arxiv.org/abs/2609.05767)
 - Episodic Memory Verbalization using Hierarchical Representations of Life-Long Robot Experience. [![arXiv 2025][b-outline-arxiv-2025]](https://arxiv.org/abs/2409.17702)
 - FindingDory: A Benchmark to Evaluate Memory in Embodied Agents. [![arXiv 2025][b-outline-arxiv-2025]](https://arxiv.org/abs/2506.15635)
@@ -853,7 +858,7 @@ Memory keeps what the assistant learns about the user and hands it back when a d
 - HaluMem: Evaluating Hallucinations in Memory Systems of Agents. [![arXiv 2026][b-outline-arxiv-2026]](https://arxiv.org/abs/2511.03506) [![Code][b-link-code-github]](https://github.com/MemTensor/HaluMem)
 - MemOps: Benchmarking Lifecycle Memory Operations in Long-Horizon Conversations. [![arXiv 2026][b-outline-arxiv-2026]](https://arxiv.org/abs/2607.12893)
 - MemPrivacy: Privacy-Preserving Personalized Memory Management for Edge-Cloud Agents. [![arXiv 2026][b-outline-arxiv-2026]](https://arxiv.org/abs/2605.09530) [![Code][b-link-code-github]](https://github.com/MemTensor/MemPrivacy) ![S→M][b-rose-s-to-m]
-- Personalize-then-Store: Benchmarking and Learning Personalized Memory for Long-horizon Agents. [![arXiv 2026][b-outline-arxiv-2026]](https://arxiv.org/abs/2605.25535) [![Code][b-link-code-github]](https://github.com/yeonjun-in/PerMemBench) ![S→M][b-rose-s-to-m]
+- Personalize-then-Store: Benchmarking and Learning Personalized Memory for Long-horizon Agents. [![NeurIPS 2026][b-gold-neurips-2026]](https://arxiv.org/abs/2605.25535) [![Code][b-link-code-github]](https://github.com/yeonjun-in/PerMemBench) ![S→M][b-rose-s-to-m]
 - ProactEgoMem: Benchmarking Proactive Memory in Streaming Egocentric Video. [![arXiv 2026][b-outline-arxiv-2026]](https://arxiv.org/abs/2610.30089) ![S→M][b-rose-s-to-m]
 - What Should Embodied Agents Remember? Benchmarking and Evaluating Memory Modality for Embodied Agents. [![arXiv 2026][b-outline-arxiv-2026]](https://arxiv.org/abs/2610.12561)
 - WorldMemArena: Evaluating Multimodal Agent Memory Through Action-World Interaction. [![arXiv 2026][b-outline-arxiv-2026]](https://arxiv.org/abs/2605.29341) [![Code][b-link-code-github]](https://github.com/UCSB-AI/WorldMemArena) ![S→M][b-rose-s-to-m]
@@ -899,6 +904,7 @@ Memory keeps what the assistant learns about the user and hands it back when a d
 - ContextWeave: A Real-World Workflow Benchmark. [![arXiv 2026][b-outline-arxiv-2026]](https://arxiv.org/abs/2608.04830) ![M→A][b-blue-m-to-a]
 - Continual Learning Bench: Evaluating Frontier AI Systems in Real-World Stateful Environments. [![arXiv 2026][b-outline-arxiv-2026]](https://arxiv.org/abs/2606.05661)
 - ContinualSkillBench: Can LLM Agents Truly Evolve Their Capabilities? [![arXiv 2026][b-outline-arxiv-2026]](https://arxiv.org/abs/2608.03874) [![Code][b-link-code-github]](https://github.com/gtynnn060110-hash/continual-skill-bench-final)
+- Do LLMs Speak the User's Language? A Study of Personalized Language Selection in Multilingual LLMs. [![arXiv 2026][b-outline-arxiv-2026]](https://arxiv.org/abs/2611.35594) [![Code][b-link-code-github]](https://github.com/LaMI-Labs/PULSE) ![M→A][b-blue-m-to-a]
 - DolphinBench: Mapping the Pareto Frontier of Agent Memory. [![arXiv 2026][b-outline-arxiv-2026]](https://arxiv.org/abs/2609.24971) ![M→A][b-blue-m-to-a]
 - DuSE-Bench: Benchmarking Joint Reasoning over Evolving Dialogue and Documents. [![arXiv 2026][b-outline-arxiv-2026]](https://arxiv.org/abs/2611.00755) [![Code][b-link-code-github]](https://github.com/JianfengGao7/DuSE-Bench) ![M→A][b-blue-m-to-a]
 - DynamicMem: A Long-Horizon Memory Benchmark in Real-World Settings. [![arXiv 2026][b-outline-arxiv-2026]](https://arxiv.org/abs/2606.22877)
@@ -921,18 +927,19 @@ Memory keeps what the assistant learns about the user and hands it back when a d
 - MemoryArena: Benchmarking Agent Memory in Interdependent Multi-Session Agentic Tasks. [![ICML 2026][b-gold-icml-2026]](https://arxiv.org/abs/2602.16313)
 - MemoryDojo: Benchmarking Poisoning Through LLM Agent Memory. [![arXiv 2026][b-outline-arxiv-2026]](https://arxiv.org/abs/2611.09721) ![S→M][b-rose-s-to-m] ![M→A][b-blue-m-to-a]
 - MemUse: Moving Memory Evaluation from Direct QA to Natural Integration in Long-Term Human-AI Conversation. [![EMNLP 2026][b-gold-emnlp-2026]](https://arxiv.org/abs/2608.24189) [![Code][b-link-code-github]](https://github.com/ryuichi-sumida/memuse) ![M→A][b-blue-m-to-a]
-- Not Your Diary, Just Your Topic: Grading the Wrong-User Control. [![arXiv 2026][b-outline-arxiv-2026]](https://arxiv.org/abs/2611.09609) ![M→A][b-blue-m-to-a]
+- Not Your Diary, Just Your Topic: Grading the Wrong-User Control. [![NeurIPS Workshop 2026][b-gold-neurips-workshop-2026]](https://arxiv.org/abs/2611.09609) ![M→A][b-blue-m-to-a]
 - One Assistant, Many Memories: Benchmarking Real-World Group Assistance When Recall Is Not Enough. [![arXiv 2026][b-outline-arxiv-2026]](https://arxiv.org/abs/2611.04867) [![Code][b-link-code-github]](https://github.com/HU-xiaobai/GroupAssistantBench) ![M→A][b-blue-m-to-a]
 - P-ContextBench: From Personal Fact Recall to Personalized Agent Behavior. [![arXiv 2026][b-outline-arxiv-2026]](https://arxiv.org/abs/2610.40959)
 - PairPref: When Should Memory Guide the Answer? A Benchmark for Contextual Preference Use. [![arXiv 2026][b-outline-arxiv-2026]](https://arxiv.org/abs/2609.34526) ![M→A][b-blue-m-to-a]
 - PAST-Bench: Benchmarking the Foundations of Recursive Self-Improvement in Personal Agents. [![arXiv 2026][b-outline-arxiv-2026]](https://arxiv.org/abs/2608.04003) [![Code][b-link-code-github]](https://github.com/Gen-Verse/PAST-Bench)
-- PATH-Bench: Path-Dependent Evaluation of Lifelong Agents. [![arXiv 2026][b-outline-arxiv-2026]](https://arxiv.org/abs/2608.01149)
+- PATH-Bench: Path-Dependent Evaluation of Lifelong Agents. [![arXiv 2026][b-outline-arxiv-2026]](https://arxiv.org/abs/2608.01149) [![Code][b-link-code-github]](https://github.com/Xidong-Yang/Pathbench)
 - PRAGMA: Evaluating Personalized Guidance with Memory Alignment in Lifelong Conversations. [![EMNLP 2026][b-gold-emnlp-2026]](https://arxiv.org/abs/2609.09664) ![M→A][b-blue-m-to-a]
-- PReMind: When Personal Memory Meets Visual Hazards. [![arXiv 2026][b-outline-arxiv-2026]](https://arxiv.org/abs/2611.23808) ![S→A][b-blue-s-to-a] ![M→A][b-blue-m-to-a]
+- PReMind: When Personal Memory Meets Visual Hazards. [![arXiv 2026][b-outline-arxiv-2026]](https://arxiv.org/abs/2611.23808) [![Code][b-link-code-github]](https://github.com/oyt9306/PReMind) ![S→A][b-blue-s-to-a] ![M→A][b-blue-m-to-a]
 - Proactive Agent Research Environment: Simulating Active Users to Evaluate Proactive Assistants. [![arXiv 2026][b-outline-arxiv-2026]](https://arxiv.org/abs/2604.00842) [![Code][b-link-code-github]](https://github.com/deepakn97/pare) ![A→S][b-sage-a-to-s]
-- ProcessPrefBench: Evaluating Cross-Task Transfer of Individual Process Preferences from Naturalistic Human-AI Interaction. [![arXiv 2026][b-outline-arxiv-2026]](https://arxiv.org/abs/2611.06065) ![M→A][b-blue-m-to-a]
-- RAG in a Trenchcoat: When Minimal Memory Is Enough for Agentic Systems, and When It Isn't. [![arXiv 2026][b-outline-arxiv-2026]](https://arxiv.org/abs/2611.22179) ![M→A][b-blue-m-to-a]
+- ProcessPrefBench: Evaluating Cross-Task Transfer of Individual Process Preferences from Naturalistic Human-AI Interaction. [![EMNLP Workshop 2026][b-gold-emnlp-workshop-2026]](https://arxiv.org/abs/2611.06065) ![M→A][b-blue-m-to-a]
+- RAG in a Trenchcoat: When Minimal Memory Is Enough for Agentic Systems, and When It Isn't. [![NeurIPS 2026][b-gold-neurips-2026]](https://arxiv.org/abs/2611.22179) ![M→A][b-blue-m-to-a]
 - RealCompanion: Benchmarking Human Understanding from Reasoning over Longitudinal Real-World Conversations. [![arXiv 2026][b-outline-arxiv-2026]](https://arxiv.org/abs/2610.01780)
+- Recall or Recheck? Evaluating Memory-Augmented Agents in Evolving Mobile Environments. [![arXiv 2026][b-outline-arxiv-2026]](https://arxiv.org/abs/2611.37136) ![M→A][b-blue-m-to-a]
 - Remembered as Brief: Stored Preferences SilentlyRemove Decision-Critical Information. [![arXiv 2026][b-outline-arxiv-2026]](https://arxiv.org/abs/2611.22697) ![S→M][b-rose-s-to-m] ![M→A][b-blue-m-to-a]
 - StreamMemBench: Streaming Evaluation of Agent Memory for Future-Oriented Assistance. [![Findings of EMNLP 2026][b-gold-findings-of-emnlp-2026]](https://arxiv.org/abs/2606.14571) [![Code][b-link-code-github]](https://github.com/landian60/StreamMemBench) ![S→M][b-rose-s-to-m]
 - The Memory Trap: Language Agents Overgeneralize from Benign Interactions. [![arXiv 2026][b-outline-arxiv-2026]](https://arxiv.org/abs/2611.07554) [![Code][b-link-code-github]](https://github.com/safety-research/memory-trap) ![M→A][b-blue-m-to-a] ![A→M][b-rose-a-to-m]
@@ -1046,6 +1053,7 @@ Action decides whether, when, and how the assistant acts on the external world, 
 ##### Choosing a separate or shared timing model
 
 - Do Proactive Agents Need an LLM to Decide When to Act? [![arXiv 2026][b-outline-arxiv-2026]](https://arxiv.org/abs/2605.30152)
+- Interactive Prompting Assistant: Just-in-Time Requirement Clarification for Agentic Software Development. [![arXiv 2026][b-outline-arxiv-2026]](https://arxiv.org/abs/2611.35585) ![S→A][b-blue-s-to-a]
 - MiniCPM-o 4.5: Towards Real-Time Full-Duplex Omni-Modal Interaction. [![arXiv 2026][b-outline-arxiv-2026]](https://arxiv.org/abs/2604.27393)
 - ProActor: Timing-Aware Reinforcement Learning for Proactive Task Scheduling Agents. [![ACL 2026][b-gold-acl-2026]](https://aclanthology.org/2026.acl-long.832/)
 - Realtime-Venus: A full-duplex interaction system with asynchronous delegation. [![arXiv 2026][b-outline-arxiv-2026]](https://arxiv.org/abs/2609.13814)
@@ -1085,7 +1093,7 @@ Action decides whether, when, and how the assistant acts on the external world, 
 - Formal Policy Enforcement for Agentic Systems. [![arXiv 2026][b-outline-arxiv-2026]](https://arxiv.org/abs/2602.16708)
 - Knowing the User Is Not Knowing What We Established: Grounding Awareness in Personal Agents. [![arXiv 2026][b-outline-arxiv-2026]](https://arxiv.org/abs/2610.18684) ![M→A][b-blue-m-to-a]
 - Memory Provenance Laundering in LLM Agents: A Non-Amplification Firewall for Persistent Memory. [![arXiv 2026][b-outline-arxiv-2026]](https://arxiv.org/abs/2607.29167) ![M→A][b-blue-m-to-a]
-- SPILLWAY: Separating Target Admission from Sanitization to Defend Tool-Using Agents against Prompt Injection. [![arXiv 2026][b-outline-arxiv-2026]](https://arxiv.org/abs/2611.07222) [![Code][b-link-code-github]](https://github.com/saintmachines/spillway) ![S→A][b-blue-s-to-a]
+- SPILLWAY: Separating Target Admission from Sanitization to Defend Tool-Using Agents against Prompt Injection. [![NeurIPS 2026][b-gold-neurips-2026]](https://arxiv.org/abs/2611.07222) [![Code][b-link-code-github]](https://github.com/saintmachines/spillway) ![S→A][b-blue-s-to-a]
 - AGrail: A Lifelong Agent Guardrail with Effective and Adaptive Safety Detection. [![ACL 2025][b-gold-acl-2025]](https://aclanthology.org/2025.acl-long.399/)
 - Effective Red-Teaming of Policy-Adherent Agents. [![EMNLP 2025][b-gold-emnlp-2025]](https://arxiv.org/abs/2506.09600)
 
@@ -1140,7 +1148,8 @@ Action decides whether, when, and how the assistant acts on the external world, 
 
 ##### Separating retrieval, delivery, and use
 
-- Decision Context: Persistent Behavioral Learning for AI Agents. [![arXiv 2026][b-outline-arxiv-2026]](https://arxiv.org/abs/2611.08644) [![Code][b-link-code-github]](https://github.com/NimaVahdat/decision-context-memory) ![M→A][b-blue-m-to-a] ![A→M][b-rose-a-to-m]
+- AutoPersona: Continuous Personalization Injection for Long-Horizon Tasks. [![arXiv 2026][b-outline-arxiv-2026]](https://arxiv.org/abs/2611.36908) ![M→A][b-blue-m-to-a] ![A→M][b-rose-a-to-m]
+- Decision Context: Persistent Behavioral Learning for AI Agents. [![NeurIPS Workshop 2026][b-gold-neurips-workshop-2026]](https://arxiv.org/abs/2611.08644) [![Code][b-link-code-github]](https://github.com/NimaVahdat/decision-context-memory) ![M→A][b-blue-m-to-a] ![A→M][b-rose-a-to-m]
 - Demystifying Agent Skills: Why They Work-Until They Don't. [![arXiv 2026][b-outline-arxiv-2026]](https://arxiv.org/abs/2608.14036) [![Code][b-link-code-github]](https://github.com/zhiyuanjiang04/demystify-agent-skills) ![M→A][b-blue-m-to-a]
 - From Relevance to Execution Utility: Reward-Aware Dynamic Execution Gating for Skill-Based LLM Agents. [![arXiv 2026][b-outline-arxiv-2026]](https://arxiv.org/abs/2608.09168)
 - Relevance Does Not Imply Applicability: Experience Activation for Personal GUI Agents. [![arXiv 2026][b-outline-arxiv-2026]](https://arxiv.org/abs/2609.33304) ![M→A][b-blue-m-to-a]
@@ -1204,6 +1213,7 @@ Action decides whether, when, and how the assistant acts on the external world, 
 - Agentic Coding Needs Proactivity, Not Just Autonomy. [![arXiv 2026][b-outline-arxiv-2026]](https://arxiv.org/abs/2605.06717)
 - AI Assistants Overassist. [![arXiv 2026][b-outline-arxiv-2026]](https://arxiv.org/abs/2607.21306)
 - AutoBuddy: Evaluating Proactive, Always-On Agents on Task Discovery and Execution in a Simulated Workplace. [![arXiv 2026][b-outline-arxiv-2026]](https://arxiv.org/abs/2611.12393) ![S→A][b-blue-s-to-a]
+- CoPlay: Learning When to Speak and What to Say as Game Companions. [![arXiv 2026][b-outline-arxiv-2026]](https://arxiv.org/abs/2611.37162) [![Code][b-link-code-github]](https://github.com/openraiser/CoPlayer) ![S→A][b-blue-s-to-a]
 - DIVE: Benchmarking Full-Duplex Interaction with Visual Engagement in Continuous Streams. [![arXiv 2026][b-outline-arxiv-2026]](https://arxiv.org/abs/2610.28405)
 - DuplexAct-Bench: Broadening Full-Duplex Speech Evaluation toward Proactive Interaction across Diverse Behavioral Requirements. [![arXiv 2026][b-outline-arxiv-2026]](https://arxiv.org/abs/2609.39446)
 - DuplexAct: How Interactive Are Frontier Full-Duplex Spoken Language Models? [![arXiv 2026][b-outline-arxiv-2026]](https://arxiv.org/abs/2610.17738)
@@ -1236,6 +1246,7 @@ Action decides whether, when, and how the assistant acts on the external world, 
 
 - After the Attacker Leaves: Benchmarking Carryover Attacks on LLM Agents. [![EMNLP 2026][b-gold-emnlp-2026]](https://arxiv.org/abs/2610.28425)
 - Agent Memory Is a Surface for Endogenous Authorization Laundering. [![NeurIPS Workshop 2026][b-gold-neurips-workshop-2026]](https://arxiv.org/abs/2609.01836) [![Code][b-link-code-github]](https://github.com/tommasocerruti/eal-bench) ![M→A][b-blue-m-to-a]
+- Ask, Forget, Repair: What Provenance-Gated Agent Memory Costs Across Six Language Models. [![arXiv 2026][b-outline-arxiv-2026]](https://arxiv.org/abs/2611.36401) ![M→A][b-blue-m-to-a]
 - Claw-SWE-Bench: A Benchmark for Evaluating OpenClaw-style Agent Harnesses on Coding Tasks. [![arXiv 2026][b-outline-arxiv-2026]](https://arxiv.org/abs/2606.12344) [![Code][b-link-code-github]](https://github.com/opensquilla/claw-swe-bench)
 - CoSec: Benchmarking Agent Security in Communities. [![arXiv 2026][b-outline-arxiv-2026]](https://arxiv.org/abs/2609.34790)
 - DelegationBench: Measuring When AI Agents Should Ask Before Acting. [![arXiv 2026][b-outline-arxiv-2026]](https://arxiv.org/abs/2610.05532) [![Code][b-link-code-github]](https://github.com/PieLord757/delegation-bench)
@@ -1653,7 +1664,7 @@ Works the survey cites in its Introduction and Foundations: early visions of per
 
 ### Introduction and Foundations
 
-- StreamPro: From Reactive Perception to Proactive Decision-Making in Streaming Video. [![arXiv 2026][b-outline-arxiv-2026]](https://arxiv.org/abs/2605.16381)
+- StreamPro: Reinforcement Learning with Multi-Grained Rewards for Proactive Streaming Video Understanding. [![arXiv 2026][b-outline-arxiv-2026]](https://arxiv.org/abs/2605.16381)
 - A Survey of Context Engineering for Large Language Models. [![arXiv 2025][b-outline-arxiv-2025]](https://arxiv.org/abs/2507.13334) [![Code][b-link-code-github]](https://github.com/Meirtz/Awesome-Context-Engineering)
 - Cognitive Architectures for Language Agents. [![TMLR 2024][b-gold-tmlr-2024]](https://arxiv.org/abs/2309.02427) [![Code][b-link-code-github]](https://github.com/ysymyth/awesome-language-agents)
 - A Path Towards Autonomous Machine Intelligence. [![OpenReview 2022][b-gold-openreview-2022]](https://openreview.net/forum?id=BZ5a1r-kVsf)
@@ -1797,6 +1808,7 @@ If this list helps your work, please cite the survey:
 [b-gold-emnlp-2024]: assets/badges/gold-emnlp-2024.svg
 [b-gold-emnlp-2025]: assets/badges/gold-emnlp-2025.svg
 [b-gold-emnlp-2026]: assets/badges/gold-emnlp-2026.svg
+[b-gold-emnlp-workshop-2026]: assets/badges/gold-emnlp-workshop-2026.svg
 [b-gold-findings-of-acl-2025]: assets/badges/gold-findings-of-acl-2025.svg
 [b-gold-findings-of-acl-2026]: assets/badges/gold-findings-of-acl-2026.svg
 [b-gold-findings-of-emnlp-2023]: assets/badges/gold-findings-of-emnlp-2023.svg
