@@ -1468,5 +1468,18 @@
     "sources": [],
     "checked": "2026-11-27",
     "added": "2026-11-27"
+  },
+  {
+    "id": "off-grid-ai-pro",
+    "series": "Off Grid AI",
+    "section": "products-digital",
+    "title": "Off Grid AI Pro",
+    "org": "Wednesday Solutions",
+    "links": {
+      "website": "https://getoffgridai.co/pro"
+    },
+    "sources": [],
+    "checked": "2026-12-01",
+    "added": "2026-12-01"
   }
 ]
