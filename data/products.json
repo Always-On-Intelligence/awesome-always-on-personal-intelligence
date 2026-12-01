@@ -188,6 +188,18 @@
     ]
   },
   {
+    "id": "droid",
+    "series": "Droid",
+    "section": "products-digital",
+    "title": "Droid",
+    "org": "Droid",
+    "links": {
+      "website": "https://alexanderdetkov.github.io/droid/"
+    },
+    "sources": [],
+    "checked": "2026-11-30"
+  },
+  {
     "id": "chatgpt-scheduledtasks",
     "series": "ChatGPT",
     "section": "products-digital",
