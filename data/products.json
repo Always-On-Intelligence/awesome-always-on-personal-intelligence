@@ -532,6 +532,11 @@
         "date": "2026-11",
         "label": "Voice mode for Muse",
         "url": "https://muse.ai/"
+      },
+      {
+        "date": "2026-11",
+        "label": "Apple Watch and Wear OS apps",
+        "url": "https://apps.apple.com/us/app/muse-from-meta/id6760173601"
       }
     ]
   },
@@ -1481,5 +1486,32 @@
     "sources": [],
     "checked": "2026-12-01",
     "added": "2026-12-01"
+  },
+  {
+    "id": "claude-apple-watch",
+    "series": "Claude",
+    "section": "products-wearable",
+    "title": "Claude for Apple Watch",
+    "org": "Anthropic",
+    "links": {
+      "website": "https://support.claude.com/en/articles/18637277-use-claude-for-apple-watch"
+    },
+    "sources": [],
+    "checked": "2026-12-02",
+    "added": "2026-12-02"
+  },
+  {
+    "id": "muse-charm",
+    "series": "Muse",
+    "section": "products-wearable",
+    "title": "Charm",
+    "org": "Meta",
+    "links": {
+      "website": "https://www.meta.com/muse-charm/"
+    },
+    "logo": "muse.ai",
+    "sources": [],
+    "checked": "2026-12-02",
+    "added": "2026-12-02"
   }
 ]
