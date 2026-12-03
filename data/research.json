@@ -11884,5 +11884,138 @@
       "M→A"
     ],
     "added": "2026-12-01"
+  },
+  {
+    "id": "hyperharness2026",
+    "section": "sec-4-3-6",
+    "title": "HyperHarness: Learning to Generate Personalized Agent Harnesses from User Histories",
+    "year": 2026,
+    "venue": "arXiv",
+    "links": {
+      "paper": "https://arxiv.org/abs/2611.29062"
+    },
+    "tags": [
+      "M→A"
+    ],
+    "added": "2026-11-25"
+  },
+  {
+    "id": "wasp2026",
+    "section": "sec-4-1-2",
+    "group": "Parametric memory",
+    "title": "WASP: Continual Weight Adaptation for Streaming LLM Personalization",
+    "year": 2026,
+    "venue": "arXiv",
+    "links": {
+      "paper": "https://arxiv.org/abs/2611.30134"
+    },
+    "tags": [
+      "M→A"
+    ],
+    "added": "2026-11-25"
+  },
+  {
+    "id": "healthikigai2026",
+    "section": "sec-5-4-2",
+    "group": "Using personal and task context",
+    "title": "Health Ikigai: Semantic Conversational Interfaces for Wearable Health Data to Support Behavioral Change for Senior Indian",
+    "year": 2026,
+    "venue": "arXiv",
+    "links": {
+      "paper": "https://arxiv.org/abs/2611.28883"
+    },
+    "tags": [
+      "S→A",
+      "M→A"
+    ],
+    "added": "2026-11-25"
+  },
+  {
+    "id": "composingindependentlydistilled2026",
+    "section": "sec-4-3-6",
+    "title": "Composing Independently Distilled Memory and Retrieval Policies for Long-Term Agents",
+    "year": 2026,
+    "venue": "arXiv",
+    "links": {
+      "paper": "https://arxiv.org/abs/2611.30230"
+    },
+    "tags": [
+      "M→A"
+    ],
+    "added": "2026-11-25"
+  },
+  {
+    "id": "contextfact2026",
+    "section": "sec-4-3-1",
+    "group": "Encoding",
+    "title": "ContextFact: Remembering Facts in Context for Long-Term Conversational Agents",
+    "year": 2026,
+    "venue": "arXiv",
+    "links": {
+      "paper": "https://arxiv.org/abs/2611.29155",
+      "code": "https://github.com/JiayuHuang01/ContextFact"
+    },
+    "tags": [
+      "S→M"
+    ],
+    "added": "2026-11-25"
+  },
+  {
+    "id": "mmmem2026",
+    "section": "sec-4-4-3",
+    "title": "MMMem: Self-Improving Agents with Task-Aware Multimodal Experience Consolidation",
+    "year": 2026,
+    "venue": "arXiv",
+    "links": {
+      "paper": "https://arxiv.org/abs/2611.30287"
+    },
+    "tags": [
+      "M→A",
+      "A→M"
+    ],
+    "added": "2026-11-25"
+  },
+  {
+    "id": "speakwhenyou2026",
+    "section": "sec-3-3-6",
+    "title": "Speak When You See It: Proactive Task Assistants Should Wait for Evidence, Not the Clock",
+    "year": 2026,
+    "venue": "arXiv",
+    "links": {
+      "paper": "https://arxiv.org/abs/2611.30895"
+    },
+    "tags": [
+      "S→A"
+    ],
+    "added": "2026-11-25"
+  },
+  {
+    "id": "howshoulda2026",
+    "section": "sec-4-3-4",
+    "group": "Consolidation",
+    "title": "How Should a Home Robot Update Its Memories When Human Routines Change?",
+    "year": 2026,
+    "venue": "arXiv",
+    "links": {
+      "paper": "https://arxiv.org/abs/2611.29818",
+      "code": "https://github.com/nesl/memory-for-home-robots"
+    },
+    "tags": [
+      "S→M",
+      "M→S"
+    ],
+    "added": "2026-11-25"
+  },
+  {
+    "id": "consumertimevalidity2026",
+    "section": "sec-5-3-4",
+    "group": "Rechecking after a pause or handoff",
+    "title": "Consumer-Time Validity in Stateful AI Runtimes: Verifying Recovered State and Deferred Authority",
+    "year": 2026,
+    "venue": "arXiv",
+    "links": {
+      "paper": "https://arxiv.org/abs/2611.29004"
+    },
+    "added": "2026-11-25"
   }
 ]

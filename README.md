@@ -11,7 +11,7 @@
 
 <p>
   <a href="https://doi.org/10.20944/preprints202611.0793.v1"><img src="assets/badges/header-doi.svg" height="18" alt="DOI 10.20944/preprints202611.0793.v1"/></a>
-  <img src="assets/badges/header-papers.svg" height="18" alt="953 papers"/>
+  <img src="assets/badges/header-papers.svg" height="18" alt="962 papers"/>
   <a href="LICENSE"><img src="assets/badges/header-license.svg" height="18" alt="MIT License"/></a>
   <a href="https://github.com/Always-On-Intelligence/awesome-always-on-personal-intelligence/stargazers"><img src="https://img.shields.io/github/stars/Always-On-Intelligence/awesome-always-on-personal-intelligence?style=social" height="18" alt="GitHub stars"/></a>
 </p>
@@ -133,6 +133,7 @@ Products are listed apart from research works, one line per product with its off
 <tr><td nowrap valign="top"><img src="https://www.google.com/s2/favicons?domain=chatgpt.com&sz=64" width="16" height="16" alt=""/> <b><a href="https://learn.chatgpt.com/docs/dots">ChatGPT Dot</a></b><br/><img src="https://www.google.com/s2/favicons?domain=chatgpt.com&sz=64" width="16" height="16" alt=""/> <b><a href="https://chatgpt.com/overview/">ChatGPT Memory</a></b><br/><img src="https://www.google.com/s2/favicons?domain=chatgpt.com&sz=64" width="16" height="16" alt=""/> <b><a href="https://learn.chatgpt.com/docs/automations">ChatGPT Scheduled Tasks</a></b></td><td>OpenAI</td><td nowrap valign="top"><img src="assets/badges/gold-l4.svg" height="18" alt="L4" align="top"/> <img src="assets/badges/sage-a-to-s.svg" height="18" alt="A→S" align="top"/><br/><img src="assets/badges/muted-no-level.svg" height="18" alt="No level" align="top"/><br/><img src="assets/badges/muted-no-level.svg" height="18" alt="No level" align="top"/></td></tr>
 <tr><td nowrap valign="top"><img src="https://www.google.com/s2/favicons?domain=claude.com&sz=64" width="16" height="16" alt=""/> <b><a href="https://claude.com/product/cowork">Claude Cowork</a></b><br/><img src="https://www.google.com/s2/favicons?domain=claude.com&sz=64" width="16" height="16" alt=""/> <b><a href="https://claude.com/product/claude-duet">Claude Duet</a></b></td><td>Anthropic</td><td nowrap valign="top"><img src="assets/badges/grey-l2.svg" height="18" alt="L2" align="top"/><br/><img src="assets/badges/gold-l3.svg" height="18" alt="L3" align="top"/> <img src="assets/badges/blue-m-to-a.svg" height="18" alt="M→A" align="top"/></td></tr>
 <tr><td nowrap valign="top"><img src="https://www.google.com/s2/favicons?domain=microsoft.com&sz=64" width="16" height="16" alt=""/> <b><a href="https://copilot.microsoft.com/">Copilot on Windows</a></b><br/><img src="https://www.google.com/s2/favicons?domain=microsoft.com&sz=64" width="16" height="16" alt=""/> <b><a href="https://support.microsoft.com/en-us/windows/ai/ai-features/retrace-your-steps-with-recall">Windows Recall</a></b></td><td>Microsoft</td><td nowrap valign="top"><img src="assets/badges/muted-no-level.svg" height="18" alt="No level" align="top"/><br/><img src="assets/badges/grey-l2.svg" height="18" alt="L2" align="top"/> <img src="assets/badges/rose-s-to-m.svg" height="18" alt="S→M" align="top"/></td></tr>
+<tr><td nowrap valign="top"><img src="https://www.google.com/s2/favicons?domain=doubao.com&sz=64" width="16" height="16" alt=""/> <b><a href="https://www.doubao.com/xiaodou">Doubao 小豆 (Xiaodou)</a></b></td><td>ByteDance (Doubao)</td><td nowrap valign="top"><img src="assets/badges/gold-l3.svg" height="18" alt="L3" align="top"/> <img src="assets/badges/blue-s-to-a.svg" height="18" alt="S→A" align="top"/> <img src="assets/badges/blue-m-to-a.svg" height="18" alt="M→A" align="top"/></td></tr>
 <tr><td nowrap valign="top"><img src="https://www.google.com/s2/favicons?domain=github.io&sz=64" width="16" height="16" alt=""/> <b><a href="https://alexanderdetkov.github.io/droid/">Droid</a></b></td><td>Droid</td><td nowrap valign="top"><img src="assets/badges/muted-no-level.svg" height="18" alt="No level" align="top"/></td></tr>
 <tr><td nowrap valign="top"><img src="https://www.google.com/s2/favicons?domain=langchain.com&sz=64" width="16" height="16" alt=""/> <b><a href="https://github.com/langchain-ai/executive-ai-assistant">EAIA (Executive AI Assistant)</a></b></td><td>LangChain</td><td nowrap valign="top"><img src="assets/badges/gold-l4.svg" height="18" alt="L4" align="top"/></td></tr>
 <tr><td nowrap valign="top"><img src="https://www.google.com/s2/favicons?domain=folk.com&sz=64" width="16" height="16" alt=""/> <b><a href="https://www.folk.com/">Folk</a></b></td><td>folk</td><td nowrap valign="top"><img src="assets/badges/gold-l4.svg" height="18" alt="L4" align="top"/></td></tr>
@@ -398,6 +399,7 @@ Sensing takes in observations and feedback from the user and the world, forming 
 - Ask Now, Use Later: Benchmarking the Proactivity Gap in Long-Lived LLM Agents. [![EMNLP 2026][b-gold-emnlp-2026]](https://arxiv.org/abs/2605.28108)
 - EgoAsk: Egocentric Teaching of Personalized Object Knowledge for Household Robots. [![arXiv 2026][b-outline-arxiv-2026]](https://arxiv.org/abs/2609.16766)
 - N₀-TWAM: Scaling Tactile-Native World-Action Model for Contact-Rich Manipulation. [![arXiv 2026][b-outline-arxiv-2026]](https://arxiv.org/abs/2607.23783) [![Code][b-link-code-github]](https://github.com/neoteai/N0-TWAM)
+- Speak When You See It: Proactive Task Assistants Should Wait for Evidence, Not the Clock. [![arXiv 2026][b-outline-arxiv-2026]](https://arxiv.org/abs/2611.30895) ![S→A][b-blue-s-to-a]
 - Scaling Context-Aware Task Assistants that Learn from Demonstration and Adapt through Mixed-Initiative Dialogue. [![UIST 2025][b-gold-uist-2025]](https://doi.org/10.1145/3746059.3747700)
 
 <a id="sec-3-3-7"></a>
@@ -593,6 +595,7 @@ Memory keeps what the assistant learns about the user and hands it back when a d
 - Instant Weight-Space Consolidation for Long-Term Memory in LLMs. [![arXiv 2026][b-outline-arxiv-2026]](https://arxiv.org/abs/2611.20759)
 - ProTTT: Learning to Learn Semantic User Memory with Test-Time Training. [![arXiv 2026][b-outline-arxiv-2026]](https://arxiv.org/abs/2609.32564)
 - Route to Remember: Adaptive Memory Selection for LLM Agents. [![NeurIPS Workshop 2026][b-gold-neurips-workshop-2026]](https://arxiv.org/abs/2611.05636)
+- WASP: Continual Weight Adaptation for Streaming LLM Personalization. [![arXiv 2026][b-outline-arxiv-2026]](https://arxiv.org/abs/2611.30134) ![M→A][b-blue-m-to-a]
 - MEMORYLLM: Towards Self-Updatable Large Language Models. [![arXiv 2024][b-outline-arxiv-2024]](https://arxiv.org/abs/2402.04624) [![Code][b-link-code-github]](https://github.com/wangyu-ustc/MemoryLLM)
 
 ##### The choice of a storage architecture
@@ -653,6 +656,7 @@ Memory keeps what the assistant learns about the user and hands it back when a d
 
 ##### Encoding
 
+- ContextFact: Remembering Facts in Context for Long-Term Conversational Agents. [![arXiv 2026][b-outline-arxiv-2026]](https://arxiv.org/abs/2611.29155) [![Code][b-link-code-github]](https://github.com/JiayuHuang01/ContextFact) ![S→M][b-rose-s-to-m]
 - FTA-Mem: Fact-Time-Affect Anchored Memory for Low-Density Long-Term Dialogue. [![arXiv 2026][b-outline-arxiv-2026]](https://arxiv.org/abs/2608.16303)
 - Interpreting at Write Time: A Policy Ablation for Multi-Goal Agent Memory. [![NeurIPS Workshop 2026][b-gold-neurips-workshop-2026]](https://arxiv.org/abs/2610.02897)
 - MEM1: Learning to Synergize Memory and Reasoning for Efficient Long-Horizon Agents. [![ICLR 2026][b-gold-iclr-2026]](https://arxiv.org/abs/2506.15841)
@@ -740,6 +744,7 @@ Memory keeps what the assistant learns about the user and hands it back when a d
 - Auto-Dreamer: Learning Offline Memory Consolidation for Language Agents. [![arXiv 2026][b-outline-arxiv-2026]](https://arxiv.org/abs/2605.20616)
 - Can LLM Agents Organize Their Own Memory? [![arXiv 2026][b-outline-arxiv-2026]](https://arxiv.org/abs/2611.11929) [![Code][b-link-code-github]](https://github.com/Qi202/SoMem) ![M→A][b-blue-m-to-a]
 - CogniFold: Always-On Proactive Memory via Cognitive Folding. [![arXiv 2026][b-outline-arxiv-2026]](https://arxiv.org/abs/2605.13438) [![Code][b-link-code-github]](https://github.com/OpenNorve/CogniFold)
+- How Should a Home Robot Update Its Memories When Human Routines Change? [![arXiv 2026][b-outline-arxiv-2026]](https://arxiv.org/abs/2611.29818) [![Code][b-link-code-github]](https://github.com/nesl/memory-for-home-robots) ![S→M][b-rose-s-to-m] ![M→S][b-sage-m-to-s]
 - HyperTrace: Hypothesis-Based Preference Tracing for Online LLM Personalization. [![Findings of EMNLP 2026][b-gold-findings-of-emnlp-2026]](https://arxiv.org/abs/2609.09835) [![Code][b-link-code-github]](https://github.com/jiseshen/HyperTrace)
 - Hypotheses-Guided Self Distillation for Continual Personalization. [![arXiv 2026][b-outline-arxiv-2026]](https://arxiv.org/abs/2609.00251) ![M→A][b-blue-m-to-a] ![A→M][b-rose-a-to-m]
 - LightMem: Lightweight and Efficient Memory-Augmented Generation. [![ICLR 2026][b-gold-iclr-2026]](https://arxiv.org/abs/2510.18866) [![Code][b-link-code-github]](https://github.com/zjunlp/LightMem)
@@ -782,8 +787,10 @@ Memory keeps what the assistant learns about the user and hands it back when a d
 #### Learning the Memory Policy
 
 - Adaptive Memory Index Evolution for Agents. [![arXiv 2026][b-outline-arxiv-2026]](https://arxiv.org/abs/2610.34977)
+- Composing Independently Distilled Memory and Retrieval Policies for Long-Term Agents. [![arXiv 2026][b-outline-arxiv-2026]](https://arxiv.org/abs/2611.30230) ![M→A][b-blue-m-to-a]
 - EvoGroup: A Self-Evolving Harness for Group Agents in Shared Contexts. [![arXiv 2026][b-outline-arxiv-2026]](https://arxiv.org/abs/2611.03868) [![Code][b-link-code-github]](https://github.com/BigggFatttRabittt/EvoGroup)
 - EvoMemState: Evolving Memory State for Personal Agents. [![arXiv 2026][b-outline-arxiv-2026]](https://arxiv.org/abs/2611.03743) [![Code][b-link-code-github]](https://github.com/XMUDeepLIT/EvoMemState.git) ![M→A][b-blue-m-to-a]
+- HyperHarness: Learning to Generate Personalized Agent Harnesses from User Histories. [![arXiv 2026][b-outline-arxiv-2026]](https://arxiv.org/abs/2611.29062) ![M→A][b-blue-m-to-a]
 - Learning Personalized Memory Gating from Delayed One-Sided Feedback. [![arXiv 2026][b-outline-arxiv-2026]](https://arxiv.org/abs/2610.23812) ![A→M][b-rose-a-to-m]
 - Learning What to Share and What to Personalize: Hierarchical Strategy Co-Evolution for Agent Memory. [![EMNLP 2026][b-gold-emnlp-2026]](https://arxiv.org/abs/2608.25329) ![A→M][b-rose-a-to-m]
 - MemLife: Curating and Reasoning over Long-Term Egocentric Video Memories. [![arXiv 2026][b-outline-arxiv-2026]](https://arxiv.org/abs/2609.40195) ![S→M][b-rose-s-to-m] ![M→A][b-blue-m-to-a]
@@ -809,6 +816,7 @@ Memory keeps what the assistant learns about the user and hands it back when a d
 - Do Personalized Skills Help Coding Agents? An Empirical Study of Developer Interaction Traces. [![arXiv 2026][b-outline-arxiv-2026]](https://arxiv.org/abs/2608.10319) ![M→A][b-blue-m-to-a] ![A→M][b-rose-a-to-m]
 - Memory-R1: Enhancing Large Language Model Agents to Manage and Utilize Memories via Reinforcement Learning. [![ACL 2026][b-gold-acl-2026]](https://arxiv.org/abs/2508.19828) ![A→M][b-rose-a-to-m]
 - Memory-R2: Fair Credit Assignment for Long-Horizon Memory-Augmented LLM Agents. [![arXiv 2026][b-outline-arxiv-2026]](https://arxiv.org/abs/2605.21768) ![A→M][b-rose-a-to-m]
+- MMMem: Self-Improving Agents with Task-Aware Multimodal Experience Consolidation. [![arXiv 2026][b-outline-arxiv-2026]](https://arxiv.org/abs/2611.30287) ![M→A][b-blue-m-to-a] ![A→M][b-rose-a-to-m]
 - Muscle Memory for Agents: Compile not Merely Retrieve. [![arXiv 2026][b-outline-arxiv-2026]](https://arxiv.org/abs/2608.08995) ![M→A][b-blue-m-to-a] ![A→M][b-rose-a-to-m]
 - PRIME: Training Free Proactive Reasoning via Iterative Memory Evolution for User-Centric Agent. [![arXiv 2026][b-outline-arxiv-2026]](https://arxiv.org/abs/2604.07645) ![A→M][b-rose-a-to-m]
 - Promptile: Recovering and Reusing Prompting Strategies from LLM Interaction Histories. [![arXiv 2026][b-outline-arxiv-2026]](https://arxiv.org/abs/2610.26485) ![M→A][b-blue-m-to-a] ![A→M][b-rose-a-to-m]
@@ -1100,6 +1108,7 @@ Action decides whether, when, and how the assistant acts on the external world, 
 
 ##### Rechecking after a pause or handoff
 
+- Consumer-Time Validity in Stateful AI Runtimes: Verifying Recovered State and Deferred Authority. [![arXiv 2026][b-outline-arxiv-2026]](https://arxiv.org/abs/2611.29004)
 - Mind Your HEARTBEAT! Claw Background Execution Inherently Enables Silent Memory Pollution. [![arXiv 2026][b-outline-arxiv-2026]](https://arxiv.org/abs/2603.23064)
 - Temporary Authority, Permanent Effects: Commit-Time Authorization for LLM Agents. [![arXiv 2026][b-outline-arxiv-2026]](https://arxiv.org/abs/2607.10487)
 - When Memory Becomes Authority: Benchmarking Authority Collapse at the Memory Consolidation Boundary. [![arXiv 2026][b-outline-arxiv-2026]](https://arxiv.org/abs/2608.01679)
@@ -1131,6 +1140,7 @@ Action decides whether, when, and how the assistant acts on the external world, 
 - CoLearn: An Agentic Tutor that Learns its Learner in a Human--AI Co-Learning Loop. [![EMNLP 2026][b-gold-emnlp-2026]](https://arxiv.org/abs/2609.21154) ![M→A][b-blue-m-to-a] ![A→M][b-rose-a-to-m]
 - Designing with Cinematic Language: An Intent-Driven Approach to Human-AI Video Clip Co-Creation. [![arXiv 2026][b-outline-arxiv-2026]](https://arxiv.org/abs/2611.07377) ![M→A][b-blue-m-to-a] ![A→M][b-rose-a-to-m]
 - Embodied Agents Meet Personalization: Investigating Challenges and Solutions Through the Lens of Memory Utilization. [![ICLR 2026][b-gold-iclr-2026]](https://arxiv.org/abs/2505.16348) [![Code][b-link-code-github]](https://github.com/Connoriginal/MEMENTO) ![M→A][b-blue-m-to-a]
+- Health Ikigai: Semantic Conversational Interfaces for Wearable Health Data to Support Behavioral Change for Senior Indian. [![arXiv 2026][b-outline-arxiv-2026]](https://arxiv.org/abs/2611.28883) ![S→A][b-blue-s-to-a] ![M→A][b-blue-m-to-a]
 - LiveAsset: Learning Intent Assets from Corrective Interactions for Agent Runtime Control. [![arXiv 2026][b-outline-arxiv-2026]](https://arxiv.org/abs/2611.11560) [![Code][b-link-code-github]](https://github.com/landian60/LiveAsset) ![M→A][b-blue-m-to-a] ![A→M][b-rose-a-to-m]
 - Love for Believable AI: Artificial Partiality and Relationship Persistence as an Engineerable Stance. [![arXiv 2026][b-outline-arxiv-2026]](https://arxiv.org/abs/2610.09895) ![M→A][b-blue-m-to-a]
 - MementoGUI: Learning Agentic Multimodal Memory Control for Long-Horizon GUI Agents. [![arXiv 2026][b-outline-arxiv-2026]](https://arxiv.org/abs/2605.18652) ![M→A][b-blue-m-to-a]
