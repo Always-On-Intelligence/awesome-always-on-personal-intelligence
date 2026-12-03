@@ -7258,7 +7258,7 @@
   {
     "id": "suggestedisnot2026",
     "section": "sec-4-3-5",
-    "title": "Suggested Is Not Superseded: A Pre-Registered Evaluation of a System-One Model as a Memory-Retirement Gate",
+    "title": "Suggested Change Is a Separate Test for Memory-Retirement Gates",
     "year": 2026,
     "venue": "arXiv",
     "links": {
@@ -11772,7 +11772,8 @@
     "year": 2026,
     "venue": "arXiv",
     "links": {
-      "paper": "https://arxiv.org/abs/2611.36401"
+      "paper": "https://arxiv.org/abs/2611.36401",
+      "code": "https://github.com/Radmo3/memgate"
     },
     "tags": [
       "M→A"
@@ -11884,5 +11885,371 @@
       "M→A"
     ],
     "added": "2026-12-01"
+  },
+  {
+    "id": "alwaysonbut2026",
+    "section": "sec-8-4",
+    "group": "Measuring Benefit and Burden Over Months",
+    "title": "Always-On, But Worth It? How Older Adults Use a Wearable AI Memory Agent in Daily Life",
+    "year": 2026,
+    "venue": "arXiv",
+    "links": {
+      "paper": "https://arxiv.org/abs/2611.41402"
+    },
+    "tags": [
+      "S→M",
+      "M→A"
+    ],
+    "added": "2026-12-03"
+  },
+  {
+    "id": "jarvisbench2026-2",
+    "section": "sec-4-5-2",
+    "group": "Coupling and later use: state influences subsequent decisions",
+    "title": "JARVIS-Bench: Benchmarking Personal Intelligence Agents on Long-Horizon Real-User Daily Traces",
+    "year": 2026,
+    "venue": "arXiv",
+    "links": {
+      "paper": "https://arxiv.org/abs/2611.40844"
+    },
+    "tags": [
+      "M→A"
+    ],
+    "added": "2026-12-03"
+  },
+  {
+    "id": "streamdr2026",
+    "section": "sec-3-5-2",
+    "group": "Readiness and response timing",
+    "title": "StreamDR: Benchmarking Deep Research on Streaming Video",
+    "year": 2026,
+    "venue": "arXiv",
+    "links": {
+      "paper": "https://arxiv.org/abs/2611.41405"
+    },
+    "tags": [
+      "S→A"
+    ],
+    "added": "2026-12-03"
+  },
+  {
+    "id": "streamdlm2026",
+    "section": "sec-5-3-1",
+    "group": "Choosing a separate or shared timing model",
+    "title": "StreamDLM: Streaming Video Understanding with Diffusion Large Language Model",
+    "year": 2026,
+    "venue": "arXiv",
+    "links": {
+      "paper": "https://arxiv.org/abs/2611.38688"
+    },
+    "tags": [
+      "S→A"
+    ],
+    "added": "2026-12-03"
+  },
+  {
+    "id": "whennothingannounces2026",
+    "section": "sec-4-3-4",
+    "group": "Correction",
+    "title": "When Nothing Announces the Change: Derivation-Certificate Memory under Silent Environment Drift",
+    "year": 2026,
+    "venue": "arXiv",
+    "links": {
+      "paper": "https://arxiv.org/abs/2611.40585"
+    },
+    "tags": [
+      "M→A",
+      "M→S"
+    ],
+    "added": "2026-12-03"
+  },
+  {
+    "id": "personarobotbench2026",
+    "section": "sec-4-5-2",
+    "group": "Coupling and later use: state influences subsequent decisions",
+    "title": "PersonaRobotBench: A Benchmark for User-Preference Inference and Personalized Robot Execution",
+    "year": 2026,
+    "venue": "arXiv",
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.01475"
+    },
+    "tags": [
+      "M→A"
+    ],
+    "added": "2026-12-03"
+  },
+  {
+    "id": "emotiondisentangledmemory2026",
+    "section": "sec-4-3-1",
+    "group": "Encoding",
+    "title": "Emotion-Disentangled Memory Management Framework for LLM Agents",
+    "year": 2026,
+    "venue": "arXiv",
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.01725"
+    },
+    "tags": [
+      "M→A"
+    ],
+    "added": "2026-12-03"
+  },
+  {
+    "id": "opiniontargetmemory2026",
+    "section": "sec-4-3-2",
+    "group": "Indexing",
+    "title": "Opinion-Target Memory: Connecting Opinions Across Long-Term Personal Experiences",
+    "year": 2026,
+    "venue": "arXiv",
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.01733"
+    },
+    "tags": [
+      "M→A"
+    ],
+    "added": "2026-12-03"
+  },
+  {
+    "id": "sleeptimetraining2026",
+    "section": "sec-6-4",
+    "group": "Revising model parameters from personal feedback",
+    "title": "Sleep-Time Training: From Deployment Experience to Persistent Agent Improvement",
+    "year": 2026,
+    "venue": "arXiv",
+    "links": {
+      "paper": "https://arxiv.org/abs/2611.39784"
+    },
+    "tags": [
+      "M→A",
+      "A→M"
+    ],
+    "added": "2026-12-03"
+  },
+  {
+    "id": "omnimembench2026",
+    "section": "sec-4-5-2",
+    "group": "Recall baselines",
+    "title": "OmniMemBench: Towards Scalable Evaluation of Long-Term Omni-Modal Agent Memory",
+    "year": 2026,
+    "venue": "arXiv",
+    "links": {
+      "paper": "https://arxiv.org/abs/2611.41580",
+      "code": "https://github.com/jshmshijh/OmniMemBench"
+    },
+    "tags": [
+      "M→A"
+    ],
+    "added": "2026-12-03"
+  },
+  {
+    "id": "proactiveaudiobench2026",
+    "section": "sec-5-5-2",
+    "group": "Deferred: commitments over time",
+    "title": "ProactiveAudioBench: Evaluating Condition-Driven Responses in Audio Streams",
+    "year": 2026,
+    "venue": "arXiv",
+    "links": {
+      "paper": "https://arxiv.org/abs/2611.41621"
+    },
+    "tags": [
+      "S→A"
+    ],
+    "added": "2026-12-03"
+  },
+  {
+    "id": "livecue2026",
+    "section": "sec-5-3-1",
+    "group": "Using an expressed or inferred goal",
+    "title": "LiveCue: Your VLM Is Secretly a Proactive Streaming Assistant",
+    "year": 2026,
+    "venue": "arXiv",
+    "links": {
+      "paper": "https://arxiv.org/abs/2611.40933"
+    },
+    "tags": [
+      "S→A",
+      "A→M"
+    ],
+    "added": "2026-12-03"
+  },
+  {
+    "id": "stresstalk2026",
+    "section": "sec-8-4",
+    "group": "Measuring Benefit and Burden Over Months",
+    "title": "StressTalk: Designing and Evaluating a Sensing-Guided Conversational System for Understanding Daily Stress",
+    "year": 2026,
+    "venue": "arXiv",
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.00283"
+    },
+    "tags": [
+      "S→M",
+      "M→A"
+    ],
+    "added": "2026-12-03"
+  },
+  {
+    "id": "beyondthetask2026",
+    "section": "sec-4-5-2",
+    "group": "Admission: what enters the store",
+    "title": "Beyond the Task: What Patterns Do Multimodal Agents Pick Up While Doing Their Job?",
+    "year": 2026,
+    "venue": "arXiv",
+    "links": {
+      "paper": "https://arxiv.org/abs/2611.39243"
+    },
+    "tags": [
+      "S→M",
+      "M→A"
+    ],
+    "added": "2026-12-03"
+  },
+  {
+    "id": "blackboxtest2026",
+    "section": "sec-5-3-5",
+    "title": "Black-Box Test-Time Personalization: Optimality and Collaboration",
+    "year": 2026,
+    "venue": "arXiv",
+    "links": {
+      "paper": "https://arxiv.org/abs/2611.40278"
+    },
+    "tags": [
+      "M→A",
+      "A→M"
+    ],
+    "added": "2026-12-03"
+  },
+  {
+    "id": "egosos2026",
+    "section": "sec-5-5-2",
+    "group": "Proactive: acting or staying silent",
+    "title": "EgoSOS: Benchmarking Streaming Off-Screen Sound Understanding for Proactive Egocentric Assistants",
+    "year": 2026,
+    "venue": "arXiv",
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.01461"
+    },
+    "tags": [
+      "S→A"
+    ],
+    "added": "2026-12-03"
+  },
+  {
+    "id": "dacr2026",
+    "section": "sec-4-3-3",
+    "group": "Retrieval",
+    "title": "D-ACR: Dialogue-Aware Context Retrieval for Long-Term Conversational Memory",
+    "year": 2026,
+    "venue": "arXiv",
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.01976"
+    },
+    "tags": [
+      "M→A"
+    ],
+    "added": "2026-12-03"
+  },
+  {
+    "id": "proactvl22026",
+    "section": "sec-5-3-5",
+    "title": "Proact-VL2: Reinforcement Learning for Open-Ended Proactive Real-Time Streaming Interaction",
+    "year": 2026,
+    "venue": "arXiv",
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.01017"
+    },
+    "tags": [
+      "S→A"
+    ],
+    "added": "2026-12-03"
+  },
+  {
+    "id": "epistream2026",
+    "section": "sec-3-3-4",
+    "group": "Boundary timing and its value",
+    "title": "EpiStream: Utility-Aware Temporal Abstraction for Dense-Action Streams",
+    "year": 2026,
+    "venue": "arXiv",
+    "links": {
+      "paper": "https://arxiv.org/abs/2611.40515"
+    },
+    "tags": [
+      "S→M"
+    ],
+    "added": "2026-12-03"
+  },
+  {
+    "id": "memrr2026",
+    "section": "sec-4-5-2",
+    "group": "Recall baselines",
+    "title": "MemRR: Benchmarking Cross-Modal Referential Reasoning in Long-Term Multimodal Memory",
+    "year": 2026,
+    "venue": "arXiv",
+    "links": {
+      "paper": "https://arxiv.org/abs/2611.40794",
+      "code": "https://anonymous.4open.science/r/MemRR_benchmarking-0E78/"
+    },
+    "tags": [
+      "M→A"
+    ],
+    "added": "2026-12-03"
+  },
+  {
+    "id": "comparebeforeyou2026",
+    "section": "sec-4-3-3",
+    "group": "Retrieval",
+    "title": "Compare Before You Pack: Single-Pass Joint Evidence Selection for Long-Term Conversational Memory",
+    "year": 2026,
+    "venue": "arXiv",
+    "links": {
+      "paper": "https://arxiv.org/abs/2611.40954"
+    },
+    "tags": [
+      "M→A"
+    ],
+    "added": "2026-12-03"
+  },
+  {
+    "id": "retain2026",
+    "section": "sec-4-3-1",
+    "group": "Encoding",
+    "title": "RETAIN: Online Visual Query Localisation with Bounded Object-Level Memory",
+    "year": 2026,
+    "venue": "arXiv",
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.00920",
+      "code": "https://github.com/SparshRastogi/RETAIN"
+    },
+    "tags": [
+      "S→M"
+    ],
+    "added": "2026-12-03"
+  },
+  {
+    "id": "wmbench2026",
+    "section": "sec-4-5-2",
+    "group": "Coupling and later use: state influences subsequent decisions",
+    "title": "WM-Bench: A Diagnostic Benchmark for Working Memory in Egocentric Visual Assistants",
+    "year": 2026,
+    "venue": "arXiv",
+    "links": {
+      "paper": "https://arxiv.org/abs/2611.38397"
+    },
+    "tags": [
+      "S→M",
+      "M→A"
+    ],
+    "added": "2026-12-03"
+  },
+  {
+    "id": "gcp2026",
+    "section": "sec-5-3-4",
+    "group": "Checking permission before an action takes effect",
+    "title": "GCP: A Safety-Aware, Payment-Agnostic Commerce Protocol for Automotive and Mobility Agents",
+    "year": 2026,
+    "venue": "arXiv",
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.01127"
+    },
+    "added": "2026-12-03"
   }
 ]
