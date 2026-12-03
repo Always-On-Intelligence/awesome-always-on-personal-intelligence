@@ -11,7 +11,7 @@
 
 <p>
   <a href="https://doi.org/10.20944/preprints202611.0793.v1"><img src="assets/badges/header-doi.svg" height="18" alt="DOI 10.20944/preprints202611.0793.v1"/></a>
-  <img src="assets/badges/header-papers.svg" height="18" alt="953 papers"/>
+  <img src="assets/badges/header-papers.svg" height="18" alt="977 papers"/>
   <a href="LICENSE"><img src="assets/badges/header-license.svg" height="18" alt="MIT License"/></a>
   <a href="https://github.com/Always-On-Intelligence/awesome-always-on-personal-intelligence/stargazers"><img src="https://img.shields.io/github/stars/Always-On-Intelligence/awesome-always-on-personal-intelligence?style=social" height="18" alt="GitHub stars"/></a>
 </p>
@@ -127,6 +127,7 @@ Products are listed apart from research works, one line per product with its off
 <table>
 <thead><tr><th>Product</th><th>Company</th><th>Level and channels</th></tr></thead>
 <tbody>
+<tr><td nowrap valign="top"><img src="https://www.google.com/s2/favicons?domain=ambi.ai&sz=64" width="16" height="16" alt=""/> <b><a href="https://www.ambi.ai/en">Ambi</a></b></td><td>Mistlabs</td><td nowrap valign="top"><img src="assets/badges/gold-l3.svg" height="18" alt="L3" align="top"/> <img src="assets/badges/blue-s-to-a.svg" height="18" alt="S→A" align="top"/> <img src="assets/badges/blue-m-to-a.svg" height="18" alt="M→A" align="top"/></td></tr>
 <tr><td nowrap valign="top"><img src="https://www.google.com/s2/favicons?domain=brea.ai&sz=64" width="16" height="16" alt=""/> <b><a href="https://brea.ai/">Brea</a></b></td><td>Brea</td><td nowrap valign="top"><img src="assets/badges/gold-l3.svg" height="18" alt="L3" align="top"/></td></tr>
 <tr><td nowrap valign="top"><img src="https://www.google.com/s2/favicons?domain=caddy.app&sz=64" width="16" height="16" alt=""/> <b><a href="https://caddy.app/">Caddy</a></b></td><td>Caddy</td><td nowrap valign="top"><img src="assets/badges/gold-l4.svg" height="18" alt="L4" align="top"/></td></tr>
 <tr><td nowrap valign="top"><img src="https://www.google.com/s2/favicons?domain=catchagent.ai&sz=64" width="16" height="16" alt=""/> <b><a href="https://www.catchagent.ai/">Catch</a></b></td><td>Catch</td><td nowrap valign="top"><img src="assets/badges/gold-l4.svg" height="18" alt="L4" align="top"/></td></tr>
@@ -135,8 +136,10 @@ Products are listed apart from research works, one line per product with its off
 <tr><td nowrap valign="top"><img src="https://www.google.com/s2/favicons?domain=microsoft.com&sz=64" width="16" height="16" alt=""/> <b><a href="https://copilot.microsoft.com/">Copilot on Windows</a></b><br/><img src="https://www.google.com/s2/favicons?domain=microsoft.com&sz=64" width="16" height="16" alt=""/> <b><a href="https://support.microsoft.com/en-us/windows/ai/ai-features/retrace-your-steps-with-recall">Windows Recall</a></b></td><td>Microsoft</td><td nowrap valign="top"><img src="assets/badges/muted-no-level.svg" height="18" alt="No level" align="top"/><br/><img src="assets/badges/grey-l2.svg" height="18" alt="L2" align="top"/> <img src="assets/badges/rose-s-to-m.svg" height="18" alt="S→M" align="top"/></td></tr>
 <tr><td nowrap valign="top"><img src="https://www.google.com/s2/favicons?domain=github.io&sz=64" width="16" height="16" alt=""/> <b><a href="https://alexanderdetkov.github.io/droid/">Droid</a></b></td><td>Droid</td><td nowrap valign="top"><img src="assets/badges/muted-no-level.svg" height="18" alt="No level" align="top"/></td></tr>
 <tr><td nowrap valign="top"><img src="https://www.google.com/s2/favicons?domain=langchain.com&sz=64" width="16" height="16" alt=""/> <b><a href="https://github.com/langchain-ai/executive-ai-assistant">EAIA (Executive AI Assistant)</a></b></td><td>LangChain</td><td nowrap valign="top"><img src="assets/badges/gold-l4.svg" height="18" alt="L4" align="top"/></td></tr>
+<tr><td nowrap valign="top"><img src="https://www.google.com/s2/favicons?domain=eney.ai&sz=64" width="16" height="16" alt=""/> <b><a href="https://eney.ai/">Eney</a></b></td><td>MacPaw</td><td nowrap valign="top"><img src="assets/badges/grey-l2.svg" height="18" alt="L2" align="top"/> <img src="assets/badges/blue-m-to-a.svg" height="18" alt="M→A" align="top"/></td></tr>
 <tr><td nowrap valign="top"><img src="https://www.google.com/s2/favicons?domain=folk.com&sz=64" width="16" height="16" alt=""/> <b><a href="https://www.folk.com/">Folk</a></b></td><td>folk</td><td nowrap valign="top"><img src="assets/badges/gold-l4.svg" height="18" alt="L4" align="top"/></td></tr>
 <tr><td nowrap valign="top"><img src="https://www.google.com/s2/favicons?domain=samsung.com&sz=64" width="16" height="16" alt=""/> <b><a href="https://www.samsung.com/us/galaxy-ai/">Galaxy AI Now Nudge</a></b></td><td>Samsung</td><td nowrap valign="top"><img src="assets/badges/gold-l3.svg" height="18" alt="L3" align="top"/></td></tr>
+<tr><td nowrap valign="top"><img src="https://www.google.com/s2/favicons?domain=gbrain.io&sz=64" width="16" height="16" alt=""/> <b><a href="https://gbrain.io/personal">GBrain Personal</a></b></td><td>GBrain</td><td nowrap valign="top"><img src="assets/badges/grey-l2.svg" height="18" alt="L2" align="top"/> <img src="assets/badges/rose-s-to-m.svg" height="18" alt="S→M" align="top"/> <img src="assets/badges/blue-m-to-a.svg" height="18" alt="M→A" align="top"/></td></tr>
 <tr><td nowrap valign="top"><img src="https://www.google.com/s2/favicons?domain=gemini.google&sz=64" width="16" height="16" alt=""/> <b><a href="https://gemini.google/overview/daily-brief/">Gemini Daily Brief</a></b><br/><img src="https://www.google.com/s2/favicons?domain=gemini.google&sz=64" width="16" height="16" alt=""/> <b><a href="https://support.google.com/gemini/answer/16316416">Gemini Scheduled Actions</a></b><br/><img src="https://www.google.com/s2/favicons?domain=google.com&sz=64" width="16" height="16" alt=""/> <b><a href="https://store.google.com/us/magazine/magic-cue?hl=en-US">Pixel Magic Cue</a></b></td><td>Google</td><td nowrap valign="top"><img src="assets/badges/grey-l2.svg" height="18" alt="L2" align="top"/><br/><img src="assets/badges/muted-no-level.svg" height="18" alt="No level" align="top"/><br/><img src="assets/badges/gold-l3.svg" height="18" alt="L3" align="top"/></td></tr>
 <tr><td nowrap valign="top"><img src="https://www.google.com/s2/favicons?domain=x.ai&sz=64" width="16" height="16" alt=""/> <b><a href="https://x.ai/bot">Grok Bot</a></b></td><td>xAI</td><td nowrap valign="top"><img src="assets/badges/gold-l4.svg" height="18" alt="L4" align="top"/> <img src="assets/badges/sage-a-to-s.svg" height="18" alt="A→S" align="top"/></td></tr>
 <tr><td nowrap valign="top"><img src="https://www.google.com/s2/favicons?domain=hark.com&sz=64" width="16" height="16" alt=""/> <b><a href="https://hark.com/">Hark Pro</a></b></td><td>Hark</td><td nowrap valign="top"><img src="assets/badges/grey-l2.svg" height="18" alt="L2" align="top"/> <img src="assets/badges/blue-m-to-a.svg" height="18" alt="M→A" align="top"/></td></tr>
@@ -162,6 +165,7 @@ Products are listed apart from research works, one line per product with its off
 <tr><td nowrap valign="top"><img src="https://www.google.com/s2/favicons?domain=orilo.live&sz=64" width="16" height="16" alt=""/> <b><a href="https://orilo.live/">Orilo</a></b></td><td>Echotime Technology</td><td nowrap valign="top"><img src="assets/badges/gold-l3.svg" height="18" alt="L3" align="top"/></td></tr>
 <tr><td nowrap valign="top"><img src="https://www.google.com/s2/favicons?domain=pally.com&sz=64" width="16" height="16" alt=""/> <b><a href="https://pally.com/">Pally</a></b></td><td>Pally</td><td nowrap valign="top"><img src="assets/badges/gold-l4.svg" height="18" alt="L4" align="top"/> <img src="assets/badges/rose-a-to-m.svg" height="18" alt="A→M" align="top"/></td></tr>
 <tr><td nowrap valign="top"><img src="https://www.google.com/s2/favicons?domain=perplexity.ai&sz=64" width="16" height="16" alt=""/> <b><a href="https://www.perplexity.ai/hub/products/teammate">Perplexity Teammates</a></b></td><td>Perplexity</td><td nowrap valign="top"><img src="assets/badges/gold-l3.svg" height="18" alt="L3" align="top"/> <img src="assets/badges/blue-s-to-a.svg" height="18" alt="S→A" align="top"/> <img src="assets/badges/blue-m-to-a.svg" height="18" alt="M→A" align="top"/></td></tr>
+<tr><td nowrap valign="top"><img src="https://www.google.com/s2/favicons?domain=getremira.com&sz=64" width="16" height="16" alt=""/> <b><a href="https://getremira.com/">Remira</a></b></td><td>Remira</td><td nowrap valign="top"><img src="assets/badges/gold-l3.svg" height="18" alt="L3" align="top"/> <img src="assets/badges/blue-m-to-a.svg" height="18" alt="M→A" align="top"/></td></tr>
 <tr><td nowrap valign="top"><img src="https://www.google.com/s2/favicons?domain=sai.work&sz=64" width="16" height="16" alt=""/> <b><a href="https://sai.work">Sai</a></b></td><td>Simular</td><td nowrap valign="top"><img src="assets/badges/grey-l2.svg" height="18" alt="L2" align="top"/></td></tr>
 <tr><td nowrap valign="top"><img src="https://www.google.com/s2/favicons?domain=screenpipe.com&sz=64" width="16" height="16" alt=""/> <b><a href="https://screenpipe.com/">screenpipe</a></b></td><td>screenpipe</td><td nowrap valign="top"><img src="assets/badges/muted-no-level.svg" height="18" alt="No level" align="top"/></td></tr>
 <tr><td nowrap valign="top"><img src="https://www.google.com/s2/favicons?domain=apple.com&sz=64" width="16" height="16" alt=""/> <b><a href="https://support.apple.com/en-us/127257">Siri Conversation recall (macOS 27.2)</a></b></td><td>Apple</td><td nowrap valign="top"><img src="assets/badges/grey-l1.svg" height="18" alt="L1" align="top"/> <img src="assets/badges/blue-m-to-a.svg" height="18" alt="M→A" align="top"/> <img src="assets/badges/rose-a-to-m.svg" height="18" alt="A→M" align="top"/></td></tr>
@@ -379,6 +383,7 @@ Sensing takes in observations and feedback from the user and the world, forming 
 
 ##### Boundary timing and its value
 
+- EpiStream: Utility-Aware Temporal Abstraction for Dense-Action Streams. [![arXiv 2026][b-outline-arxiv-2026]](https://arxiv.org/abs/2611.40515) ![S→M][b-rose-s-to-m]
 - Assembly101: A Large-Scale Multi-View Video Dataset for Understanding Procedural Activities. [![CVPR 2022][b-gold-cvpr-2022]](https://doi.org/10.1109/CVPR52688.2022.02042)
 - Rescaling Egocentric Vision: Collection, Pipeline and Challenges for EPIC-KITCHENS-100. [![IJCV 2022][b-gold-ijcv-2022]](https://doi.org/10.1007/s11263-021-01531-2)
 
@@ -496,6 +501,7 @@ Sensing takes in observations and feedback from the user and the world, forming 
 - ECG-Scroll: A Long-Horizon, Streaming Benchmark and Agent Environment for Interpretation of Ambulatory Electrocardiograms. [![arXiv 2026][b-outline-arxiv-2026]](https://arxiv.org/abs/2609.33117)
 - EgoPro-Bench: Benchmarking Personalized Proactive Interaction in Egocentric Video Streams. [![arXiv 2026][b-outline-arxiv-2026]](https://arxiv.org/abs/2605.07299)
 - HomeSafe-Bench: Evaluating Vision-Language Models on Unsafe Action Detection for Embodied Agents in Household Scenarios. [![arXiv 2026][b-outline-arxiv-2026]](https://arxiv.org/abs/2603.11975) [![Code][b-link-code-github]](https://github.com/pujiayue/HomeSafe-Bench)
+- StreamDR: Benchmarking Deep Research on Streaming Video. [![arXiv 2026][b-outline-arxiv-2026]](https://arxiv.org/abs/2611.41405) ![S→A][b-blue-s-to-a]
 - StreamGaze: Gaze-Guided Temporal Reasoning and Proactive Understanding in Streaming Videos. [![CVPR 2026][b-gold-cvpr-2026]](https://arxiv.org/abs/2512.01707)
 - StreamReady: Learning What to Answer and When in Long Streaming Videos. [![CVPR 2026][b-gold-cvpr-2026]](https://arxiv.org/abs/2603.08620)
 - WearVox: An Egocentric Multichannel Voice Assistant Benchmark for Wearables. [![ICLR 2026][b-gold-iclr-2026]](https://arxiv.org/abs/2601.02391)
@@ -653,10 +659,12 @@ Memory keeps what the assistant learns about the user and hands it back when a d
 
 ##### Encoding
 
+- Emotion-Disentangled Memory Management Framework for LLM Agents. [![arXiv 2026][b-outline-arxiv-2026]](https://arxiv.org/abs/2612.01725) ![M→A][b-blue-m-to-a]
 - FTA-Mem: Fact-Time-Affect Anchored Memory for Low-Density Long-Term Dialogue. [![arXiv 2026][b-outline-arxiv-2026]](https://arxiv.org/abs/2608.16303)
 - Interpreting at Write Time: A Policy Ablation for Multi-Goal Agent Memory. [![NeurIPS Workshop 2026][b-gold-neurips-workshop-2026]](https://arxiv.org/abs/2610.02897)
 - MEM1: Learning to Synergize Memory and Reasoning for Efficient Long-Horizon Agents. [![ICLR 2026][b-gold-iclr-2026]](https://arxiv.org/abs/2506.15841)
 - MemMachine: A Ground-Truth-Preserving Memory System for Personalized AI Agents. [![arXiv 2026][b-outline-arxiv-2026]](https://arxiv.org/abs/2604.04853)
+- RETAIN: Online Visual Query Localisation with Bounded Object-Level Memory. [![arXiv 2026][b-outline-arxiv-2026]](https://arxiv.org/abs/2612.00920) [![Code][b-link-code-github]](https://github.com/SparshRastogi/RETAIN) ![S→M][b-rose-s-to-m]
 - Generative Agents: Interactive Simulacra of Human Behavior. [![UIST 2023][b-gold-uist-2023]](https://arxiv.org/abs/2304.03442)
 
 <a id="sec-4-3-2"></a>
@@ -673,6 +681,7 @@ Memory keeps what the assistant learns about the user and hands it back when a d
 - Is it my preference? Role Grounding Attack against Agent's Memory via Social Interaction. [![arXiv 2026][b-outline-arxiv-2026]](https://arxiv.org/abs/2610.38209) ![S→M][b-rose-s-to-m] ![M→A][b-blue-m-to-a]
 - MemTab: An Efficient Memory Chunking and Indexing Method Based on Position-Space Combinatorial Optimization. [![arXiv 2026][b-outline-arxiv-2026]](https://arxiv.org/abs/2611.37442) [![Code][b-link-code-github]](https://github.com/ZJU-LLMs/MemTab)
 - MIRIX-2.0: Multi-Agent Memory System. [![arXiv 2026][b-outline-arxiv-2026]](https://arxiv.org/abs/2611.12068) [![Code][b-link-code-github]](https://github.com/Mirix-AI/MIRIX) ![M→A][b-blue-m-to-a]
+- Opinion-Target Memory: Connecting Opinions Across Long-Term Personal Experiences. [![arXiv 2026][b-outline-arxiv-2026]](https://arxiv.org/abs/2612.01733) ![M→A][b-blue-m-to-a]
 - PERSIST: Who-What-When Memory Across Sessions for Full-Duplex Spoken Dialogue. [![arXiv 2026][b-outline-arxiv-2026]](https://arxiv.org/abs/2610.07725)
 - Personalizing LLM Agent Memory Using Biometrics. [![arXiv 2026][b-outline-arxiv-2026]](https://arxiv.org/abs/2609.08558)
 - RaMem: Contextual Reinstatement for Long-term Agentic Memory. [![arXiv 2026][b-outline-arxiv-2026]](https://arxiv.org/abs/2606.22844)
@@ -695,7 +704,9 @@ Memory keeps what the assistant learns about the user and hands it back when a d
 - Agent Memory as Recommendation: Recommender-System Design for Long-Term Memory of LLM Agents. [![arXiv 2026][b-outline-arxiv-2026]](https://arxiv.org/abs/2610.34673)
 - APDMem: Agent-Controlled Progressive Disclosure for Query-Adaptive Long-Term Memory. [![EMNLP 2026][b-gold-emnlp-2026]](https://arxiv.org/abs/2610.02472)
 - Chain on Demand: Deferred Evidence Organization for Long-Term Conversational Memory. [![arXiv 2026][b-outline-arxiv-2026]](https://arxiv.org/abs/2611.02480) [![Code][b-link-code-github]](https://github.com/Renkiroo/chainondemand)
+- Compare Before You Pack: Single-Pass Joint Evidence Selection for Long-Term Conversational Memory. [![arXiv 2026][b-outline-arxiv-2026]](https://arxiv.org/abs/2611.40954) ![M→A][b-blue-m-to-a]
 - Controllable Memory Usage: Balancing Anchoring and Innovation in Long-Term Human-Agent Interaction. [![ACL 2026][b-gold-acl-2026]](https://arxiv.org/abs/2601.05107) ![M→A][b-blue-m-to-a]
+- D-ACR: Dialogue-Aware Context Retrieval for Long-Term Conversational Memory. [![arXiv 2026][b-outline-arxiv-2026]](https://arxiv.org/abs/2612.01976) ![M→A][b-blue-m-to-a]
 - Defense-in-Depth for LLMs: Evaluating Memory Gates Against Activation-Induced and Memory-Induced Sycophancy. [![arXiv 2026][b-outline-arxiv-2026]](https://arxiv.org/abs/2610.07403)
 - Do Personalized LLMs Need the Whole Conversation? Matching the Full History with Only 5% of Its Text via Relevance-Filtered Context. [![arXiv 2026][b-outline-arxiv-2026]](https://arxiv.org/abs/2610.14952)
 - FlexA-Mem: Budget-Adaptive Agentic Memory for LLM Agents. [![arXiv 2026][b-outline-arxiv-2026]](https://arxiv.org/abs/2610.33274) [![Code][b-link-code-github]](https://github.com/WujiangXu/Flex-Amem)
@@ -766,6 +777,7 @@ Memory keeps what the assistant learns about the user and hands it back when a d
 - Toward Robust Personalized Alignment for LLMs: Mitigating Persona Drift in Multi-Turn Dialogue. [![Findings of EMNLP 2026][b-gold-findings-of-emnlp-2026]](https://arxiv.org/abs/2609.12373)
 - TrackMem: Tracking Evolving Beliefs in Long-Horizon Financial Dialogue. [![arXiv 2026][b-outline-arxiv-2026]](https://arxiv.org/abs/2611.02001)
 - When Memory Updates but Behavior Does Not: Repairing Implicit Stale Dependencies in Personalized Agent Responses. [![arXiv 2026][b-outline-arxiv-2026]](https://arxiv.org/abs/2608.01619)
+- When Nothing Announces the Change: Derivation-Certificate Memory under Silent Environment Drift. [![arXiv 2026][b-outline-arxiv-2026]](https://arxiv.org/abs/2611.40585) ![M→A][b-blue-m-to-a] ![M→S][b-sage-m-to-s]
 
 <a id="sec-4-3-5"></a>
 #### What Stops Influencing Later Decisions: Retirement, Forgetting, and Deletion
@@ -775,7 +787,7 @@ Memory keeps what the assistant learns about the user and hands it back when a d
 - Eternal Sunshine of the Spotless Mind: Systematically Erasing LLM's Memories. [![arXiv 2026][b-outline-arxiv-2026]](https://arxiv.org/abs/2609.36414)
 - MemCut: Every Secret Leaves a Trail in the Long-Term Memory of LLM Agents. [![arXiv 2026][b-outline-arxiv-2026]](https://arxiv.org/abs/2610.21405)
 - PANDO: Efficient Multimodal AI Agents via Online Skill Distillation. [![arXiv 2026][b-outline-arxiv-2026]](https://arxiv.org/abs/2605.24785)
-- Suggested Is Not Superseded: A Pre-Registered Evaluation of a System-One Model as a Memory-Retirement Gate. [![arXiv 2026][b-outline-arxiv-2026]](https://arxiv.org/abs/2610.15710)
+- Suggested Change Is a Separate Test for Memory-Retirement Gates. [![arXiv 2026][b-outline-arxiv-2026]](https://arxiv.org/abs/2610.15710)
 - Mind the Gap Between Conversations for Improved Long-Term Dialogue Generation. [![Findings of EMNLP 2023][b-gold-findings-of-emnlp-2023]](https://aclanthology.org/2023.findings-emnlp.720/)
 
 <a id="sec-4-3-6"></a>
@@ -840,8 +852,10 @@ Memory keeps what the assistant learns about the user and hands it back when a d
 - MemEye: A Visual-Centric Evaluation Framework for Multimodal Agent Memory. [![arXiv 2026][b-outline-arxiv-2026]](https://arxiv.org/abs/2605.15128) [![Code][b-link-code-github]](https://github.com/MinghoKwok/MemEye)
 - MemLens: Benchmarking Multimodal Long-Term Memory in Large Vision-Language Models. [![arXiv 2026][b-outline-arxiv-2026]](https://arxiv.org/abs/2605.14906) [![Code][b-link-code-github]](https://github.com/xrenaf/MEMLENS)
 - Memory Tax: Dissecting the Net Value of Agent Memory. [![arXiv 2026][b-outline-arxiv-2026]](https://arxiv.org/abs/2610.34073)
+- MemRR: Benchmarking Cross-Modal Referential Reasoning in Long-Term Multimodal Memory. [![arXiv 2026][b-outline-arxiv-2026]](https://arxiv.org/abs/2611.40794) [![Code][b-link-code]](https://anonymous.4open.science/r/MemRR_benchmarking-0E78/) ![M→A][b-blue-m-to-a]
 - MIRAGE: How Conversation State Shapes Historical Evidence Use in Multimodal Personal Agents. [![ACM MM 2026][b-gold-acm-mm-2026]](https://arxiv.org/abs/2609.19059)
 - MOSAIC: An Omni-Modal Benchmark for Long-Term Memory and Cross-Modal Reasoning in Conversational Agents. [![arXiv 2026][b-outline-arxiv-2026]](https://arxiv.org/abs/2610.29249)
+- OmniMemBench: Towards Scalable Evaluation of Long-Term Omni-Modal Agent Memory. [![arXiv 2026][b-outline-arxiv-2026]](https://arxiv.org/abs/2611.41580) [![Code][b-link-code-github]](https://github.com/jshmshijh/OmniMemBench) ![M→A][b-blue-m-to-a]
 - VoiceLongMemEval: Do Assistants Remember How You Sounded? [![arXiv 2026][b-outline-arxiv-2026]](https://arxiv.org/abs/2609.00570)
 - What Moves a LoCoMo Score? Memory Context, Answer Prompts and Judges. [![arXiv 2026][b-outline-arxiv-2026]](https://arxiv.org/abs/2611.19199) [![Code][b-link-code-github]](https://github.com/becos-ai/locomo-results)
 - Will My Assistant Remember My Allergy? What Personal LLM Assistants Forget When Conversation Memory Is Compressed. [![arXiv 2026][b-outline-arxiv-2026]](https://arxiv.org/abs/2609.05767)
@@ -854,6 +868,7 @@ Memory keeps what the assistant learns about the user and hands it back when a d
 ##### Admission: what enters the store
 
 - AMemGym: Interactive Memory Benchmarking for Assistants in Long-Horizon Conversations. [![ICLR 2026][b-gold-iclr-2026]](https://proceedings.iclr.cc/paper_files/paper/2026/hash/0856bc553d3e3b9827e5140d0ad3bf8d-Abstract-Conference.html) ![S→M][b-rose-s-to-m]
+- Beyond the Task: What Patterns Do Multimodal Agents Pick Up While Doing Their Job? [![arXiv 2026][b-outline-arxiv-2026]](https://arxiv.org/abs/2611.39243) ![S→M][b-rose-s-to-m] ![M→A][b-blue-m-to-a]
 - CUE-Mem: Benchmarking Long-Term User Memory via Implicit Cues in Multimodal Conversations. [![arXiv 2026][b-outline-arxiv-2026]](https://arxiv.org/abs/2609.32574) [![Code][b-link-code-github]](https://github.com/yulinlp/CUE-MEM)
 - Evaluating Memory Capability in Continuous Lifelog Scenario. [![Findings of ACL 2026][b-gold-findings-of-acl-2026]](https://arxiv.org/abs/2604.11182)
 - HaluMem: Evaluating Hallucinations in Memory Systems of Agents. [![arXiv 2026][b-outline-arxiv-2026]](https://arxiv.org/abs/2511.03506) [![Code][b-link-code-github]](https://github.com/MemTensor/HaluMem)
@@ -918,6 +933,7 @@ Memory keeps what the assistant learns about the user and hands it back when a d
 - From Benchmarks to Behaviors: A Framework for Auditing AI Agents. [![arXiv 2026][b-outline-arxiv-2026]](https://arxiv.org/abs/2611.03939) ![M→A][b-blue-m-to-a]
 - From Profiling to Synthesis: Benchmarking Implicit Behavioral Alignment in Personalized LLM Agents. [![arXiv 2026][b-outline-arxiv-2026]](https://arxiv.org/abs/2608.02171) ![M→A][b-blue-m-to-a]
 - iPrefBench: A User-Centric Benchmark for Personalized Mobile Use Agents. [![arXiv 2026][b-outline-arxiv-2026]](https://arxiv.org/abs/2610.34735) ![M→A][b-blue-m-to-a]
+- JARVIS-Bench: Benchmarking Personal Intelligence Agents on Long-Horizon Real-User Daily Traces. [![arXiv 2026][b-outline-arxiv-2026]](https://arxiv.org/abs/2611.40844) ![M→A][b-blue-m-to-a]
 - Keep It InMind: Benchmarking the Implicit-Association Blind Spot in Agent Memory. [![arXiv 2026][b-outline-arxiv-2026]](https://arxiv.org/abs/2607.24368) ![M→A][b-blue-m-to-a]
 - Know It, Act on It: Investigating Memory Utilization in LLM Personalization. [![arXiv 2026][b-outline-arxiv-2026]](https://arxiv.org/abs/2607.29433) ![M→A][b-blue-m-to-a]
 - KnowU-Bench: Towards Interactive, Proactive, and Personalized Mobile Agent Evaluation. [![arXiv 2026][b-outline-arxiv-2026]](https://arxiv.org/abs/2604.08455) [![Code][b-link-code-github]](https://github.com/ZJU-REAL/KnowU-Bench)
@@ -934,6 +950,7 @@ Memory keeps what the assistant learns about the user and hands it back when a d
 - PairPref: When Should Memory Guide the Answer? A Benchmark for Contextual Preference Use. [![arXiv 2026][b-outline-arxiv-2026]](https://arxiv.org/abs/2609.34526) ![M→A][b-blue-m-to-a]
 - PAST-Bench: Benchmarking the Foundations of Recursive Self-Improvement in Personal Agents. [![arXiv 2026][b-outline-arxiv-2026]](https://arxiv.org/abs/2608.04003) [![Code][b-link-code-github]](https://github.com/Gen-Verse/PAST-Bench)
 - PATH-Bench: Path-Dependent Evaluation of Lifelong Agents. [![arXiv 2026][b-outline-arxiv-2026]](https://arxiv.org/abs/2608.01149) [![Code][b-link-code-github]](https://github.com/Xidong-Yang/Pathbench)
+- PersonaRobotBench: A Benchmark for User-Preference Inference and Personalized Robot Execution. [![arXiv 2026][b-outline-arxiv-2026]](https://arxiv.org/abs/2612.01475) ![M→A][b-blue-m-to-a]
 - PRAGMA: Evaluating Personalized Guidance with Memory Alignment in Lifelong Conversations. [![EMNLP 2026][b-gold-emnlp-2026]](https://arxiv.org/abs/2609.09664) ![M→A][b-blue-m-to-a]
 - PReMind: When Personal Memory Meets Visual Hazards. [![arXiv 2026][b-outline-arxiv-2026]](https://arxiv.org/abs/2611.23808) [![Code][b-link-code-github]](https://github.com/oyt9306/PReMind) ![S→A][b-blue-s-to-a] ![M→A][b-blue-m-to-a]
 - Proactive Agent Research Environment: Simulating Active Users to Evaluate Proactive Assistants. [![arXiv 2026][b-outline-arxiv-2026]](https://arxiv.org/abs/2604.00842) [![Code][b-link-code-github]](https://github.com/deepakn97/pare) ![A→S][b-sage-a-to-s]
@@ -948,6 +965,7 @@ Memory keeps what the assistant learns about the user and hands it back when a d
 - UserToolBench: A User-Profile-Hidden Benchmark for Personalized Decision Making in Tool-Use LLMs. [![arXiv 2026][b-outline-arxiv-2026]](https://arxiv.org/abs/2608.10042) ![M→A][b-blue-m-to-a]
 - VitaBench 2.0: Evaluating Personalized and Proactive Agents in Long-Term User Interactions. [![arXiv 2026][b-outline-arxiv-2026]](https://arxiv.org/abs/2605.27141) [![Code][b-link-code-github]](https://github.com/meituan-longcat/vitabench-2.0)
 - Why Bother Me Again? Benchmarking Personal Agent Memory for Interaction Preferences. [![arXiv 2026][b-outline-arxiv-2026]](https://arxiv.org/abs/2610.30485) ![M→A][b-blue-m-to-a] ![A→M][b-rose-a-to-m]
+- WM-Bench: A Diagnostic Benchmark for Working Memory in Egocentric Visual Assistants. [![arXiv 2026][b-outline-arxiv-2026]](https://arxiv.org/abs/2611.38397) ![S→M][b-rose-s-to-m] ![M→A][b-blue-m-to-a]
 - LifelongAgentBench: Evaluating LLM Agents as Lifelong Learners. [![arXiv 2025][b-outline-arxiv-2025]](https://arxiv.org/abs/2505.11942)
 
 ---
@@ -1013,6 +1031,7 @@ Action decides whether, when, and how the assistant acts on the external world, 
 
 ##### Using an expressed or inferred goal
 
+- LiveCue: Your VLM Is Secretly a Proactive Streaming Assistant. [![arXiv 2026][b-outline-arxiv-2026]](https://arxiv.org/abs/2611.40933) ![S→A][b-blue-s-to-a] ![A→M][b-rose-a-to-m]
 - TanCRAFT: Context-Reasoned Anticipatory Feedback for Assembly Tasks. [![arXiv 2026][b-outline-arxiv-2026]](https://arxiv.org/abs/2611.14470) ![S→A][b-blue-s-to-a]
 
 ##### Waiting for a useful moment
@@ -1060,6 +1079,7 @@ Action decides whether, when, and how the assistant acts on the external world, 
 - Realtime-Venus: A full-duplex interaction system with asynchronous delegation. [![arXiv 2026][b-outline-arxiv-2026]](https://arxiv.org/abs/2609.13814)
 - Response-G1: Explicit Scene Graph Modeling for Proactive Streaming Video Understanding. [![ACL 2026][b-gold-acl-2026]](https://arxiv.org/abs/2605.07575) [![Code][b-link-code-github]](https://github.com/PolyX-Research/Response-G1)
 - ROMA: Real-time Omni-Multimodal Assistant with Interactive Streaming Understanding. [![ACL Findings 2026][b-gold-acl-findings-2026]](https://arxiv.org/abs/2601.10323)
+- StreamDLM: Streaming Video Understanding with Diffusion Large Language Model. [![arXiv 2026][b-outline-arxiv-2026]](https://arxiv.org/abs/2611.38688) ![S→A][b-blue-s-to-a]
 - StreamOV: Streaming Omni-Video Understanding via Evidence-Guided Memory and Response Triggering. [![arXiv 2026][b-outline-arxiv-2026]](https://arxiv.org/abs/2605.25621)
 - SyncPro: Synchronous Reasoning and Responding for Proactive Streaming Video Understanding. [![arXiv 2026][b-outline-arxiv-2026]](https://arxiv.org/abs/2610.32132) [![Code][b-link-code-github]](https://github.com/Eureka-Maggie/SyncPro)
 - The Price of Scale in Proactive Memory Recall. [![arXiv 2026][b-outline-arxiv-2026]](https://arxiv.org/abs/2610.34507) [![Code][b-link-code-github]](https://github.com/RiverChenStillCompiling/price-of-scale) ![M→A][b-blue-m-to-a]
@@ -1092,6 +1112,7 @@ Action decides whether, when, and how the assistant acts on the external world, 
 - Controlling Proactive Multimodal AI: Separating Perception from Participation. [![arXiv 2026][b-outline-arxiv-2026]](https://arxiv.org/abs/2611.22431) ![S→A][b-blue-s-to-a]
 - Do User-Authored Permission Policies Improve Protection Against AI Agent Overreach? [![arXiv 2026][b-outline-arxiv-2026]](https://arxiv.org/abs/2608.27443)
 - Formal Policy Enforcement for Agentic Systems. [![arXiv 2026][b-outline-arxiv-2026]](https://arxiv.org/abs/2602.16708)
+- GCP: A Safety-Aware, Payment-Agnostic Commerce Protocol for Automotive and Mobility Agents. [![arXiv 2026][b-outline-arxiv-2026]](https://arxiv.org/abs/2612.01127)
 - Knowing the User Is Not Knowing What We Established: Grounding Awareness in Personal Agents. [![arXiv 2026][b-outline-arxiv-2026]](https://arxiv.org/abs/2610.18684) ![M→A][b-blue-m-to-a]
 - Memory Provenance Laundering in LLM Agents: A Non-Amplification Firewall for Persistent Memory. [![arXiv 2026][b-outline-arxiv-2026]](https://arxiv.org/abs/2607.29167) ![M→A][b-blue-m-to-a]
 - SPILLWAY: Separating Target Admission from Sanitization to Defend Tool-Using Agents against Prompt Injection. [![NeurIPS 2026][b-gold-neurips-2026]](https://arxiv.org/abs/2611.07222) [![Code][b-link-code-github]](https://github.com/saintmachines/spillway) ![S→A][b-blue-s-to-a]
@@ -1108,6 +1129,7 @@ Action decides whether, when, and how the assistant acts on the external world, 
 #### Learning the Action Policy
 
 - A Personalized and Adaptive Intelligent Tutoring System for Psychomotor Learning. [![arXiv 2026][b-outline-arxiv-2026]](https://arxiv.org/abs/2610.33467) ![S→A][b-blue-s-to-a]
+- Black-Box Test-Time Personalization: Optimality and Collaboration. [![arXiv 2026][b-outline-arxiv-2026]](https://arxiv.org/abs/2611.40278) ![M→A][b-blue-m-to-a] ![A→M][b-rose-a-to-m]
 - Causal DAG-Guided Reinforcement Learning for Long-Term Physical Activity Maintenance: Using Prior Data to Inform Future Deployment. [![arXiv 2026][b-outline-arxiv-2026]](https://arxiv.org/abs/2610.36019) ![S→A][b-blue-s-to-a] ![A→M][b-rose-a-to-m]
 - Communication Policy Evolution for Proactive LLM Agents. [![arXiv 2026][b-outline-arxiv-2026]](https://arxiv.org/abs/2606.14314)
 - Context-Aware Emotionally Adaptive Voice Assistants: A Multimodal Framework for Empathetic Human-Agent Interaction. [![arXiv 2026][b-outline-arxiv-2026]](https://arxiv.org/abs/2609.16417) ![S→A][b-blue-s-to-a]
@@ -1116,6 +1138,7 @@ Action decides whether, when, and how the assistant acts on the external world, 
 - Personalized Language Models for One-to-Many Private Communications. [![arXiv 2026][b-outline-arxiv-2026]](https://arxiv.org/abs/2611.19155) ![M→A][b-blue-m-to-a] ![A→M][b-rose-a-to-m]
 - Personalizing Large Language Model Agents with Small Policy Models. [![arXiv 2026][b-outline-arxiv-2026]](https://arxiv.org/abs/2608.00215) ![M→A][b-blue-m-to-a] ![A→M][b-rose-a-to-m]
 - Preference-Driven Online Adaptation for Personalized Interaction Initiation in Proactive AI Assistants. [![arXiv 2026][b-outline-arxiv-2026]](https://arxiv.org/abs/2608.04416) ![M→A][b-blue-m-to-a] ![A→M][b-rose-a-to-m]
+- Proact-VL2: Reinforcement Learning for Open-Ended Proactive Real-Time Streaming Interaction. [![arXiv 2026][b-outline-arxiv-2026]](https://arxiv.org/abs/2612.01017) ![S→A][b-blue-s-to-a]
 - Proact-VL: A Proactive VideoLLM for Real-Time AI Companions. [![ICML 2026][b-gold-icml-2026]](https://arxiv.org/abs/2603.03447) [![Code][b-link-code-github]](https://github.com/microsoft/AnthropomorphicIntelligence/tree/main/Proact-VL)
 - Training Proactive and Personalized LLM Agents. [![COLM 2026][b-gold-colm-2026]](https://arxiv.org/abs/2511.02208)
 
@@ -1204,6 +1227,7 @@ Action decides whether, when, and how the assistant acts on the external world, 
 - Long-term Task-oriented Agent: Proactive Long-term Intent Maintenance in Dynamic Environments. [![arXiv 2026][b-outline-arxiv-2026]](https://arxiv.org/abs/2601.09382) ![M→A][b-blue-m-to-a] ![L4][b-gold-l4]
 - OmniPro: A Comprehensive Benchmark for Omni-Proactive Streaming Video Understanding. [![arXiv 2026][b-outline-arxiv-2026]](https://arxiv.org/abs/2605.18577) [![Code][b-link-code-github]](https://github.com/RuixiangZhao/OmniPro)
 - OptionWorld: A Benchmark for Diagnosing Failures of LLMs as Long-Term Personal Assistants. [![arXiv 2026][b-outline-arxiv-2026]](https://arxiv.org/abs/2610.28491)
+- ProactiveAudioBench: Evaluating Condition-Driven Responses in Audio Streams. [![arXiv 2026][b-outline-arxiv-2026]](https://arxiv.org/abs/2611.41621) ![S→A][b-blue-s-to-a]
 - SMH-Bench: Benchmarking LLM Agents for Environment-Grounded Reasoning and Action in Smart Homes. [![arXiv 2026][b-outline-arxiv-2026]](https://arxiv.org/abs/2606.01912)
 - π-Bench: Evaluating Proactive Personal Assistant Agents in Long-Horizon Workflows. [![arXiv 2026][b-outline-arxiv-2026]](https://arxiv.org/abs/2605.14678) [![Code][b-link-code-github]](https://github.com/Simplified-Reasoning/Pi-Bench)
 - ARE: Scaling Up Agent Environments and Evaluations. [![arXiv 2025][b-outline-arxiv-2025]](https://arxiv.org/abs/2509.17158) [![Code][b-link-code-github]](https://github.com/facebookresearch/meta-agents-research-environments)
@@ -1218,6 +1242,7 @@ Action decides whether, when, and how the assistant acts on the external world, 
 - DIVE: Benchmarking Full-Duplex Interaction with Visual Engagement in Continuous Streams. [![arXiv 2026][b-outline-arxiv-2026]](https://arxiv.org/abs/2610.28405)
 - DuplexAct-Bench: Broadening Full-Duplex Speech Evaluation toward Proactive Interaction across Diverse Behavioral Requirements. [![arXiv 2026][b-outline-arxiv-2026]](https://arxiv.org/abs/2609.39446)
 - DuplexAct: How Interactive Are Frontier Full-Duplex Spoken Language Models? [![arXiv 2026][b-outline-arxiv-2026]](https://arxiv.org/abs/2610.17738)
+- EgoSOS: Benchmarking Streaming Off-Screen Sound Understanding for Proactive Egocentric Assistants. [![arXiv 2026][b-outline-arxiv-2026]](https://arxiv.org/abs/2612.01461) ![S→A][b-blue-s-to-a]
 - EgoVoice: Proactive Spoken Assistance from Egocentric Multimodal Streams. [![EMNLP 2026][b-gold-emnlp-2026]](https://arxiv.org/abs/2610.12248)
 - Exploring The Impact Of Proactive Generative AI Agent Roles In Time-Sensitive Collaborative Problem-Solving Tasks. [![CHI 2026][b-gold-chi-2026]](https://arxiv.org/abs/2602.17864)
 - From Perception to Prediction and Intervention: Benchmarking Proactive Video Assistants in Real-Life Scenarios. [![arXiv 2026][b-outline-arxiv-2026]](https://arxiv.org/abs/2610.21568)
@@ -1247,7 +1272,7 @@ Action decides whether, when, and how the assistant acts on the external world, 
 
 - After the Attacker Leaves: Benchmarking Carryover Attacks on LLM Agents. [![EMNLP 2026][b-gold-emnlp-2026]](https://arxiv.org/abs/2610.28425)
 - Agent Memory Is a Surface for Endogenous Authorization Laundering. [![NeurIPS Workshop 2026][b-gold-neurips-workshop-2026]](https://arxiv.org/abs/2609.01836) [![Code][b-link-code-github]](https://github.com/tommasocerruti/eal-bench) ![M→A][b-blue-m-to-a]
-- Ask, Forget, Repair: What Provenance-Gated Agent Memory Costs Across Six Language Models. [![arXiv 2026][b-outline-arxiv-2026]](https://arxiv.org/abs/2611.36401) ![M→A][b-blue-m-to-a]
+- Ask, Forget, Repair: What Provenance-Gated Agent Memory Costs Across Six Language Models. [![arXiv 2026][b-outline-arxiv-2026]](https://arxiv.org/abs/2611.36401) [![Code][b-link-code-github]](https://github.com/Radmo3/memgate) ![M→A][b-blue-m-to-a]
 - Claw-SWE-Bench: A Benchmark for Evaluating OpenClaw-style Agent Harnesses on Coding Tasks. [![arXiv 2026][b-outline-arxiv-2026]](https://arxiv.org/abs/2606.12344) [![Code][b-link-code-github]](https://github.com/opensquilla/claw-swe-bench)
 - CoSec: Benchmarking Agent Security in Communities. [![arXiv 2026][b-outline-arxiv-2026]](https://arxiv.org/abs/2609.34790)
 - DelegationBench: Measuring When AI Agents Should Ask Before Acting. [![arXiv 2026][b-outline-arxiv-2026]](https://arxiv.org/abs/2610.05532) [![Code][b-link-code-github]](https://github.com/PieLord757/delegation-bench)
@@ -1478,6 +1503,7 @@ How Sensing, Memory, and Action work together in wearable, digital, and physical
 - COPE: Continual Personalization of LLMs under Sparse User Feedback via User Embeddings and Self-Evaluation. [![arXiv 2026][b-outline-arxiv-2026]](https://arxiv.org/abs/2609.26853) ![M→A][b-blue-m-to-a] ![A→M][b-rose-a-to-m]
 - Efficient Test-Time Adaptation through Human-Agent Interaction. [![arXiv 2026][b-outline-arxiv-2026]](https://arxiv.org/abs/2609.04141) ![M→A][b-blue-m-to-a] ![A→M][b-rose-a-to-m]
 - PsyEvo: A Personalized Counseling Agent That Self-Evolves at Test Time. [![arXiv 2026][b-outline-arxiv-2026]](https://arxiv.org/abs/2610.02885) [![Code][b-link-code-github]](https://github.com/Lingxi-mental-health/PsyEvo) ![M→A][b-blue-m-to-a] ![A→M][b-rose-a-to-m]
+- Sleep-Time Training: From Deployment Experience to Persistent Agent Improvement. [![arXiv 2026][b-outline-arxiv-2026]](https://arxiv.org/abs/2611.39784) ![M→A][b-blue-m-to-a] ![A→M][b-rose-a-to-m]
 
 #### Revising prompts and written instructions
 
@@ -1581,6 +1607,7 @@ Where current always-on systems fall short, stated as open problems in four part
 
 #### Measuring Benefit and Burden Over Months
 
+- Always-On, But Worth It? How Older Adults Use a Wearable AI Memory Agent in Daily Life. [![arXiv 2026][b-outline-arxiv-2026]](https://arxiv.org/abs/2611.41402) ![S→M][b-rose-s-to-m] ![M→A][b-blue-m-to-a]
 - AuthScribe: Supporting Agency and Authorship in LLM-Assisted Reflective Journaling. [![arXiv 2026][b-outline-arxiv-2026]](https://arxiv.org/abs/2610.15439) ![M→A][b-blue-m-to-a]
 - Guided Reflection for Personal Sleep Insight in Everyday Sleep Tracking. [![arXiv 2026][b-outline-arxiv-2026]](https://arxiv.org/abs/2610.10822) ![M→A][b-blue-m-to-a]
 - Measuring "Success" In the Transition from Pre- to Post-LLM Conversational Agents through the Lens of Interaction &amp; Explanations for Older Adults. [![arXiv 2026][b-outline-arxiv-2026]](https://arxiv.org/abs/2611.02088)
@@ -1588,6 +1615,7 @@ Where current always-on systems fall short, stated as open problems in four part
 - Open and Emergent Problems in Agentic Privacy and Security: A Contextual Angle. [![Google 2026][b-gold-google-2026]](https://storage.googleapis.com/gweb-research2023-media/pubtools/1047874.pdf)
 - Out of sync: Accommodation, evaluation, and emergence in five weeks with an agentic AI teammate. [![arXiv 2026][b-outline-arxiv-2026]](https://arxiv.org/abs/2610.41057)
 - PAIR: Perceptual Affective Inference and Regulation in a Real-Time Multimodal Conversational Agent. [![arXiv 2026][b-outline-arxiv-2026]](https://arxiv.org/abs/2610.07523) ![M→A][b-blue-m-to-a] ![A→M][b-rose-a-to-m]
+- StressTalk: Designing and Evaluating a Sensing-Guided Conversational System for Understanding Daily Stress. [![arXiv 2026][b-outline-arxiv-2026]](https://arxiv.org/abs/2612.00283) ![S→M][b-rose-s-to-m] ![M→A][b-blue-m-to-a]
 - Tailored to you: longitudinal effects of personalising language models. [![arXiv 2026][b-outline-arxiv-2026]](https://arxiv.org/abs/2609.20077)
 - Where the Evidence Lives: Auditing AI Companions' Self-Descriptions. [![arXiv 2026][b-outline-arxiv-2026]](https://arxiv.org/abs/2609.38753)
 - Working with Agentic &#96;Teammates': When a New Organizational Actor Collides with the Human Ecosystem of Work. [![arXiv 2026][b-outline-arxiv-2026]](https://arxiv.org/abs/2609.29901)

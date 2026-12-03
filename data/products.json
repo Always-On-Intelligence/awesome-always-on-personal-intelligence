@@ -1513,5 +1513,75 @@
     "sources": [],
     "checked": "2026-12-02",
     "added": "2026-12-02"
+  },
+  {
+    "id": "remira",
+    "series": "Remira",
+    "section": "products-digital",
+    "title": "Remira",
+    "org": "Remira",
+    "links": {
+      "website": "https://getremira.com/"
+    },
+    "tags": [
+      "M→A",
+      "L3"
+    ],
+    "sources": [],
+    "checked": "2026-12-03",
+    "added": "2026-12-03"
+  },
+  {
+    "id": "gbrainpersonal",
+    "series": "GBrain",
+    "section": "products-digital",
+    "title": "Personal",
+    "org": "GBrain",
+    "links": {
+      "website": "https://gbrain.io/personal"
+    },
+    "tags": [
+      "S→M",
+      "M→A",
+      "L2"
+    ],
+    "sources": [],
+    "checked": "2026-12-03",
+    "added": "2026-12-03"
+  },
+  {
+    "id": "ambi",
+    "series": "Ambi",
+    "section": "products-digital",
+    "title": "Ambi",
+    "org": "Mistlabs",
+    "links": {
+      "website": "https://www.ambi.ai/en"
+    },
+    "tags": [
+      "S→A",
+      "M→A",
+      "L3"
+    ],
+    "sources": [],
+    "checked": "2026-12-03",
+    "added": "2026-12-03"
+  },
+  {
+    "id": "eney",
+    "series": "Eney",
+    "section": "products-digital",
+    "title": "Eney",
+    "org": "MacPaw",
+    "links": {
+      "website": "https://eney.ai/"
+    },
+    "tags": [
+      "M→A",
+      "L2"
+    ],
+    "sources": [],
+    "checked": "2026-12-03",
+    "added": "2026-12-03"
   }
 ]
