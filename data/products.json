@@ -1513,5 +1513,21 @@
     "sources": [],
     "checked": "2026-12-02",
     "added": "2026-12-02"
+  },
+  {
+    "id": "knovum",
+    "series": "Knovum",
+    "section": "products-digital",
+    "title": "Knovum",
+    "org": "madebyzan",
+    "links": {
+      "website": "https://github.com/madebyzan/knovum"
+    },
+    "tags": [
+      "L2"
+    ],
+    "sources": [],
+    "checked": "2026-12-05",
+    "added": "2026-12-05"
   }
 ]
