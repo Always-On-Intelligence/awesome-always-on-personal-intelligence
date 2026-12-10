@@ -11765,6 +11765,18 @@
     "added": "2026-12-01"
   },
   {
+    "id": "pastagicostresolution2026",
+    "section": "sec-5-5-2",
+    "group": "Authority and consequences across interactions",
+    "title": "AI Agent Cost Per Resolution Decides If It Ships",
+    "year": 2026,
+    "venue": "PastAGI",
+    "links": {
+      "blog": "https://pastagi.com/engineering/cost-per-successful-resolution-ai-agent/"
+    },
+    "added": "2026-12-10"
+  },
+  {
     "id": "askforgetrepair2026",
     "section": "sec-5-5-2",
     "group": "Authority and consequences across interactions",
