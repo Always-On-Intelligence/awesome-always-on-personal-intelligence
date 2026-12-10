@@ -1247,6 +1247,7 @@ Action decides whether, when, and how the assistant acts on the external world, 
 
 - After the Attacker Leaves: Benchmarking Carryover Attacks on LLM Agents. [![EMNLP 2026][b-gold-emnlp-2026]](https://arxiv.org/abs/2610.28425)
 - Agent Memory Is a Surface for Endogenous Authorization Laundering. [![NeurIPS Workshop 2026][b-gold-neurips-workshop-2026]](https://arxiv.org/abs/2609.01836) [![Code][b-link-code-github]](https://github.com/tommasocerruti/eal-bench) ![M→A][b-blue-m-to-a]
+- AI Agent Cost Per Resolution Decides If It Ships. [![PastAGI 2026][b-gold-pastagi-2026]](https://pastagi.com/engineering/cost-per-successful-resolution-ai-agent/)
 - Ask, Forget, Repair: What Provenance-Gated Agent Memory Costs Across Six Language Models. [![arXiv 2026][b-outline-arxiv-2026]](https://arxiv.org/abs/2611.36401) ![M→A][b-blue-m-to-a]
 - Claw-SWE-Bench: A Benchmark for Evaluating OpenClaw-style Agent Harnesses on Coding Tasks. [![arXiv 2026][b-outline-arxiv-2026]](https://arxiv.org/abs/2606.12344) [![Code][b-link-code-github]](https://github.com/opensquilla/claw-swe-bench)
 - CoSec: Benchmarking Agent Security in Communities. [![arXiv 2026][b-outline-arxiv-2026]](https://arxiv.org/abs/2609.34790)
@@ -1903,6 +1904,7 @@ If this list helps your work, please cite the survey:
 [b-gold-openreview-2022]: assets/badges/gold-openreview-2022.svg
 [b-gold-paam-1996]: assets/badges/gold-paam-1996.svg
 [b-gold-paclic-2025]: assets/badges/gold-paclic-2025.svg
+[b-gold-pastagi-2026]: assets/badges/gold-pastagi-2026.svg
 [b-gold-pets-2022]: assets/badges/gold-pets-2022.svg
 [b-gold-preprint-2026]: assets/badges/gold-preprint-2026.svg
 [b-gold-proc-ieee-1988]: assets/badges/gold-proc-ieee-1988.svg
