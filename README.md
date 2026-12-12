@@ -11,7 +11,7 @@
 
 <p>
   <a href="https://doi.org/10.20944/preprints202611.0793.v1"><img src="assets/badges/header-doi.svg" height="18" alt="DOI 10.20944/preprints202611.0793.v1"/></a>
-  <img src="assets/badges/header-papers.svg" height="18" alt="953 papers"/>
+  <img src="assets/badges/header-papers.svg" height="18" alt="954 papers"/>
   <a href="LICENSE"><img src="assets/badges/header-license.svg" height="18" alt="MIT License"/></a>
   <a href="https://github.com/Always-On-Intelligence/awesome-always-on-personal-intelligence/stargazers"><img src="https://img.shields.io/github/stars/Always-On-Intelligence/awesome-always-on-personal-intelligence?style=social" height="18" alt="GitHub stars"/></a>
 </p>
@@ -1251,6 +1251,7 @@ Action decides whether, when, and how the assistant acts on the external world, 
 - Claw-SWE-Bench: A Benchmark for Evaluating OpenClaw-style Agent Harnesses on Coding Tasks. [![arXiv 2026][b-outline-arxiv-2026]](https://arxiv.org/abs/2606.12344) [![Code][b-link-code-github]](https://github.com/opensquilla/claw-swe-bench)
 - CoSec: Benchmarking Agent Security in Communities. [![arXiv 2026][b-outline-arxiv-2026]](https://arxiv.org/abs/2609.34790)
 - DelegationBench: Measuring When AI Agents Should Ask Before Acting. [![arXiv 2026][b-outline-arxiv-2026]](https://arxiv.org/abs/2610.05532) [![Code][b-link-code-github]](https://github.com/PieLord757/delegation-bench)
+- Empowering Edge Agents: A Systematic Analysis of Edge-Cloud Collaboration in LLM Agent Execution. [![arXiv 2026][b-outline-arxiv-2026]](https://arxiv.org/abs/2610.17816) [![Code][b-link-code-github]](https://github.com/OpenBMB/EC2-Bench) [![Project][b-link-project]](https://passionate11.github.io/ec2-bench-project-page/) [![Data][b-link-data]](https://huggingface.co/datasets/chengpingan/EC2-Bench)
 - Evaluating the Hidden Costs of Personalization in Large Language Models. [![arXiv 2026][b-outline-arxiv-2026]](https://arxiv.org/abs/2608.28833) [![Code][b-link-code-github]](https://github.com/yumeng-10/personalization_risk) ![M→A][b-blue-m-to-a]
 - InferPriv: Evaluating Inferential Privacy Leakage in LLM Assistants. [![arXiv 2026][b-outline-arxiv-2026]](https://arxiv.org/abs/2610.34640) ![M→A][b-blue-m-to-a]
 - Multimodal-SEA: Benchmarking AI Agent Security under Multimodal Social Engineering Attacks. [![arXiv 2026][b-outline-arxiv-2026]](https://arxiv.org/abs/2611.08281) [![Code][b-link-code-github]](https://github.com/Zhitao-He/M-SEABench) ![S→A][b-blue-s-to-a]
