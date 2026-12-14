@@ -1636,5 +1636,23 @@
     "sources": [],
     "checked": "2026-11-24",
     "added": "2026-11-24"
+  },
+  {
+    "id": "knovum",
+    "series": "Knovum",
+    "section": "products-digital",
+    "title": "Knovum",
+    "org": "madebyzan",
+    "links": {
+      "website": "https://knovum.app/"
+    },
+    "tags": [
+      "S→M",
+      "M→A",
+      "L2"
+    ],
+    "sources": [],
+    "checked": "2026-12-14",
+    "added": "2026-12-05"
   }
 ]
