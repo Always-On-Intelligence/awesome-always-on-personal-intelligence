@@ -1601,5 +1601,40 @@
     "sources": [],
     "checked": "2026-11-25",
     "added": "2026-11-25"
+  },
+  {
+    "id": "personalintelligencein",
+    "series": "Google Search",
+    "section": "products-digital",
+    "title": "Personal Intelligence in Google Search (AI Mode)",
+    "org": "Google",
+    "links": {
+      "website": "https://support.google.com/websearch/answer/17212611?hl=en"
+    },
+    "tags": [
+      "M→A",
+      "L2"
+    ],
+    "sources": [],
+    "checked": "2026-12-14",
+    "added": "2026-11-24"
+  },
+  {
+    "id": "superhumango",
+    "series": "Superhuman",
+    "section": "products-digital",
+    "title": "Go",
+    "org": "Superhuman (formerly Grammarly)",
+    "links": {
+      "website": "https://superhuman.com/go"
+    },
+    "tags": [
+      "S→A",
+      "M→A",
+      "L3"
+    ],
+    "sources": [],
+    "checked": "2026-11-24",
+    "added": "2026-11-24"
   }
 ]

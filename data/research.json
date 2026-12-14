@@ -11709,7 +11709,7 @@
     "group": "Checking permission before an action takes effect",
     "title": "SPILLWAY: Separating Target Admission from Sanitization to Defend Tool-Using Agents against Prompt Injection",
     "year": 2026,
-    "venue": "NeurIPS",
+    "venue": "NeurIPS Workshop",
     "links": {
       "paper": "https://arxiv.org/abs/2611.07222",
       "code": "https://github.com/saintmachines/spillway"
@@ -12399,5 +12399,31 @@
       "paper": "https://arxiv.org/abs/2611.29004"
     },
     "added": "2026-11-25"
+  },
+  {
+    "id": "correctprecedentsinduce2026",
+    "section": "sec-5-3-4",
+    "group": "Checking permission before an action takes effect",
+    "title": "Correct Precedents Induce Policy Violations in On-Device LLM Agents",
+    "year": 2026,
+    "venue": "arXiv",
+    "links": {
+      "paper": "https://arxiv.org/abs/2611.27216"
+    },
+    "added": "2026-11-24"
+  },
+  {
+    "id": "actionsspeaklouder2026",
+    "section": "sec-5-2",
+    "title": "Actions Speak Louder than Words: Stateful Privacy Sniffing of LLM Agents via Behavioral Covert Channels in Web Interactions",
+    "year": 2026,
+    "venue": "arXiv",
+    "links": {
+      "paper": "https://arxiv.org/abs/2611.27046"
+    },
+    "tags": [
+      "M→A"
+    ],
+    "added": "2026-11-24"
   }
 ]
