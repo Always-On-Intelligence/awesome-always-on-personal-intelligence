@@ -11,7 +11,7 @@
 
 <p>
   <a href="https://doi.org/10.20944/preprints202611.0793.v1"><img src="assets/badges/header-doi.svg" height="18" alt="DOI 10.20944/preprints202611.0793.v1"/></a>
-  <img src="assets/badges/header-papers.svg" height="18" alt="977 papers"/>
+  <img src="assets/badges/header-papers.svg" height="18" alt="978 papers"/>
   <a href="LICENSE"><img src="assets/badges/header-license.svg" height="18" alt="MIT License"/></a>
   <a href="https://github.com/Always-On-Intelligence/awesome-always-on-personal-intelligence/stargazers"><img src="https://img.shields.io/github/stars/Always-On-Intelligence/awesome-always-on-personal-intelligence?style=social" height="18" alt="GitHub stars"/></a>
 </p>
@@ -383,7 +383,7 @@ Sensing takes in observations and feedback from the user and the world, forming 
 
 ##### Boundary timing and its value
 
-- EpiStream: Utility-Aware Temporal Abstraction for Dense-Action Streams. [![arXiv 2026][b-outline-arxiv-2026]](https://arxiv.org/abs/2611.40515) ![S→M][b-rose-s-to-m]
+- EpiStream: Utility-Aware Temporal Abstraction for Dense-Action Streams. [![NeurIPS 2026][b-gold-neurips-2026]](https://arxiv.org/abs/2611.40515) ![S→M][b-rose-s-to-m]
 - Assembly101: A Large-Scale Multi-View Video Dataset for Understanding Procedural Activities. [![CVPR 2022][b-gold-cvpr-2022]](https://doi.org/10.1109/CVPR52688.2022.02042)
 - Rescaling Egocentric Vision: Collection, Pipeline and Challenges for EPIC-KITCHENS-100. [![IJCV 2022][b-gold-ijcv-2022]](https://doi.org/10.1007/s11263-021-01531-2)
 
@@ -933,7 +933,7 @@ Memory keeps what the assistant learns about the user and hands it back when a d
 - From Benchmarks to Behaviors: A Framework for Auditing AI Agents. [![arXiv 2026][b-outline-arxiv-2026]](https://arxiv.org/abs/2611.03939) ![M→A][b-blue-m-to-a]
 - From Profiling to Synthesis: Benchmarking Implicit Behavioral Alignment in Personalized LLM Agents. [![arXiv 2026][b-outline-arxiv-2026]](https://arxiv.org/abs/2608.02171) ![M→A][b-blue-m-to-a]
 - iPrefBench: A User-Centric Benchmark for Personalized Mobile Use Agents. [![arXiv 2026][b-outline-arxiv-2026]](https://arxiv.org/abs/2610.34735) ![M→A][b-blue-m-to-a]
-- JARVIS-Bench: Benchmarking Personal Intelligence Agents on Long-Horizon Real-User Daily Traces. [![arXiv 2026][b-outline-arxiv-2026]](https://arxiv.org/abs/2611.40844) ![M→A][b-blue-m-to-a]
+- JARVIS-Bench: Benchmarking Personal Intelligence Agents on Long-Horizon Real-User Daily Traces. [![NeurIPS 2026][b-gold-neurips-2026]](https://arxiv.org/abs/2611.40844) ![M→A][b-blue-m-to-a]
 - Keep It InMind: Benchmarking the Implicit-Association Blind Spot in Agent Memory. [![arXiv 2026][b-outline-arxiv-2026]](https://arxiv.org/abs/2607.24368) ![M→A][b-blue-m-to-a]
 - Know It, Act on It: Investigating Memory Utilization in LLM Personalization. [![arXiv 2026][b-outline-arxiv-2026]](https://arxiv.org/abs/2607.29433) ![M→A][b-blue-m-to-a]
 - KnowU-Bench: Towards Interactive, Proactive, and Personalized Mobile Agent Evaluation. [![arXiv 2026][b-outline-arxiv-2026]](https://arxiv.org/abs/2604.08455) [![Code][b-link-code-github]](https://github.com/ZJU-REAL/KnowU-Bench)
@@ -1276,6 +1276,7 @@ Action decides whether, when, and how the assistant acts on the external world, 
 - Claw-SWE-Bench: A Benchmark for Evaluating OpenClaw-style Agent Harnesses on Coding Tasks. [![arXiv 2026][b-outline-arxiv-2026]](https://arxiv.org/abs/2606.12344) [![Code][b-link-code-github]](https://github.com/opensquilla/claw-swe-bench)
 - CoSec: Benchmarking Agent Security in Communities. [![arXiv 2026][b-outline-arxiv-2026]](https://arxiv.org/abs/2609.34790)
 - DelegationBench: Measuring When AI Agents Should Ask Before Acting. [![arXiv 2026][b-outline-arxiv-2026]](https://arxiv.org/abs/2610.05532) [![Code][b-link-code-github]](https://github.com/PieLord757/delegation-bench)
+- Empowering Edge Agents: A Systematic Analysis of Edge-Cloud Collaboration in LLM Agent Execution. [![arXiv 2026][b-outline-arxiv-2026]](https://arxiv.org/abs/2610.17816) [![Code][b-link-code-github]](https://github.com/OpenBMB/EC2-Bench) [![Project][b-link-project]](https://passionate11.github.io/ec2-bench-project-page/) [![Data][b-link-data]](https://huggingface.co/datasets/chengpingan/EC2-Bench)
 - Evaluating the Hidden Costs of Personalization in Large Language Models. [![arXiv 2026][b-outline-arxiv-2026]](https://arxiv.org/abs/2608.28833) [![Code][b-link-code-github]](https://github.com/yumeng-10/personalization_risk) ![M→A][b-blue-m-to-a]
 - InferPriv: Evaluating Inferential Privacy Leakage in LLM Assistants. [![arXiv 2026][b-outline-arxiv-2026]](https://arxiv.org/abs/2610.34640) ![M→A][b-blue-m-to-a]
 - Multimodal-SEA: Benchmarking AI Agent Security under Multimodal Social Engineering Attacks. [![arXiv 2026][b-outline-arxiv-2026]](https://arxiv.org/abs/2611.08281) [![Code][b-link-code-github]](https://github.com/Zhitao-He/M-SEABench) ![S→A][b-blue-s-to-a]

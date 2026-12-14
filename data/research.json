@@ -11887,6 +11887,21 @@
     "added": "2026-12-01"
   },
   {
+    "id": "ec2-bench-2026",
+    "section": "sec-5-5-2",
+    "group": "Authority and consequences across interactions",
+    "title": "Empowering Edge Agents: A Systematic Analysis of Edge-Cloud Collaboration in LLM Agent Execution",
+    "year": 2026,
+    "venue": "arXiv",
+    "links": {
+      "paper": "https://arxiv.org/abs/2610.17816",
+      "project": "https://passionate11.github.io/ec2-bench-project-page/",
+      "code": "https://github.com/OpenBMB/EC2-Bench",
+      "data": "https://huggingface.co/datasets/chengpingan/EC2-Bench"
+    },
+    "added": "2026-12-12"
+  },
+  {
     "id": "alwaysonbut2026",
     "section": "sec-8-4",
     "group": "Measuring Benefit and Burden Over Months",
@@ -11908,7 +11923,7 @@
     "group": "Coupling and later use: state influences subsequent decisions",
     "title": "JARVIS-Bench: Benchmarking Personal Intelligence Agents on Long-Horizon Real-User Daily Traces",
     "year": 2026,
-    "venue": "arXiv",
+    "venue": "NeurIPS",
     "links": {
       "paper": "https://arxiv.org/abs/2611.40844"
     },
@@ -12168,7 +12183,7 @@
     "group": "Boundary timing and its value",
     "title": "EpiStream: Utility-Aware Temporal Abstraction for Dense-Action Streams",
     "year": 2026,
-    "venue": "arXiv",
+    "venue": "NeurIPS",
     "links": {
       "paper": "https://arxiv.org/abs/2611.40515"
     },
