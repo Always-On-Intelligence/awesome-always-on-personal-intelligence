@@ -11884,5 +11884,20 @@
       "M→A"
     ],
     "added": "2026-12-01"
+  },
+  {
+    "id": "ec2-bench-2026",
+    "section": "sec-5-5-2",
+    "group": "Authority and consequences across interactions",
+    "title": "Empowering Edge Agents: A Systematic Analysis of Edge-Cloud Collaboration in LLM Agent Execution",
+    "year": 2026,
+    "venue": "arXiv",
+    "links": {
+      "paper": "https://arxiv.org/abs/2610.17816",
+      "project": "https://passionate11.github.io/ec2-bench-project-page/",
+      "code": "https://github.com/OpenBMB/EC2-Bench",
+      "data": "https://huggingface.co/datasets/chengpingan/EC2-Bench"
+    },
+    "added": "2026-12-12"
   }
 ]
