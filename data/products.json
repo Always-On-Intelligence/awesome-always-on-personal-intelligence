@@ -1654,5 +1654,20 @@
     "sources": [],
     "checked": "2026-12-14",
     "added": "2026-12-05"
+  },
+  {
+    "id": "krewbot",
+    "series": "KrewBot",
+    "section": "products-digital",
+    "title": "KrewBot",
+    "org": "KrewBot",
+    "links": {
+      "website": "https://www.krewbot.com/"
+    },
+    "tags": [
+      "L3"
+    ],
+    "sources": [],
+    "checked": "2026-12-14"
   }
 ]
