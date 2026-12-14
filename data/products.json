@@ -1515,20 +1515,108 @@
     "added": "2026-12-02"
   },
   {
-    "id": "personalintelligencein",
-    "series": "Google Search",
+    "id": "remira",
+    "series": "Remira",
     "section": "products-digital",
-    "title": "Personal Intelligence in Google Search (AI Mode)",
-    "org": "Google",
+    "title": "Remira",
+    "org": "Remira",
     "links": {
-      "website": "https://blog.google/products-and-platforms/products/search/google-search-personal-intelligence-apps/"
+      "website": "https://getremira.com/"
+    },
+    "tags": [
+      "M→A",
+      "L3"
+    ],
+    "sources": [],
+    "checked": "2026-12-03",
+    "added": "2026-12-03"
+  },
+  {
+    "id": "gbrainpersonal",
+    "series": "GBrain",
+    "section": "products-digital",
+    "title": "Personal",
+    "org": "GBrain",
+    "links": {
+      "website": "https://gbrain.io/personal"
+    },
+    "tags": [
+      "S→M",
+      "M→A",
+      "L2"
+    ],
+    "sources": [],
+    "checked": "2026-12-03",
+    "added": "2026-12-03"
+  },
+  {
+    "id": "ambi",
+    "series": "Ambi",
+    "section": "products-digital",
+    "title": "Ambi",
+    "org": "Mistlabs",
+    "links": {
+      "website": "https://www.ambi.ai/en"
+    },
+    "tags": [
+      "S→A",
+      "M→A",
+      "L3"
+    ],
+    "sources": [],
+    "checked": "2026-12-03",
+    "added": "2026-12-03"
+  },
+  {
+    "id": "eney",
+    "series": "Eney",
+    "section": "products-digital",
+    "title": "Eney",
+    "org": "MacPaw",
+    "links": {
+      "website": "https://eney.ai/"
     },
     "tags": [
       "M→A",
       "L2"
     ],
     "sources": [],
-    "checked": "2026-11-24",
+    "checked": "2026-12-03",
+    "added": "2026-12-03"
+  },
+  {
+    "id": "xiaodou",
+    "series": "Doubao",
+    "section": "products-digital",
+    "title": "小豆 (Xiaodou)",
+    "org": "ByteDance (Doubao)",
+    "links": {
+      "website": "https://www.doubao.com/xiaodou"
+    },
+    "tags": [
+      "S→A",
+      "M→A",
+      "L3"
+    ],
+    "sources": [],
+    "checked": "2026-11-25",
+    "added": "2026-11-25"
+  },
+  {
+    "id": "personalintelligencein",
+    "series": "Google Search",
+    "section": "products-digital",
+    "title": "Personal Intelligence in Google Search (AI Mode)",
+    "org": "Google",
+    "links": {
+      "website": "https://support.google.com/websearch/answer/17212611?hl=en"
+    },
+    "tags": [
+      "M→A",
+      "L2"
+    ],
+    "sources": [],
+    "checked": "2026-12-14",
     "added": "2026-11-24"
   },
   {
