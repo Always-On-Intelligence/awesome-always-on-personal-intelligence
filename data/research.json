@@ -12425,5 +12425,19 @@
       "M→A"
     ],
     "added": "2026-11-24"
+  },
+  {
+    "id": "memonce2026",
+    "section": "sec-4-1-2",
+    "group": "Code and dense state",
+    "title": "MemOnce: A Scalable Memory Architecture for Large Language Models",
+    "year": 2026,
+    "venue": "arXiv",
+    "links": {
+      "paper": "https://arxiv.org/abs/2611.27973",
+      "project": "https://clare-nie.github.io/MemOnce",
+      "code": "https://github.com/Clare-Nie/MemOnce"
+    },
+    "added": "2026-12-14"
   }
 ]

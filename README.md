@@ -11,7 +11,7 @@
 
 <p>
   <a href="https://doi.org/10.20944/preprints202611.0793.v1"><img src="assets/badges/header-doi.svg" height="18" alt="DOI 10.20944/preprints202611.0793.v1"/></a>
-  <img src="assets/badges/header-papers.svg" height="18" alt="989 papers"/>
+  <img src="assets/badges/header-papers.svg" height="18" alt="990 papers"/>
   <a href="LICENSE"><img src="assets/badges/header-license.svg" height="18" alt="MIT License"/></a>
   <a href="https://github.com/Always-On-Intelligence/awesome-always-on-personal-intelligence/stargazers"><img src="https://img.shields.io/github/stars/Always-On-Intelligence/awesome-always-on-personal-intelligence?style=social" height="18" alt="GitHub stars"/></a>
 </p>
@@ -593,6 +593,7 @@ Memory keeps what the assistant learns about the user and hands it back when a d
 ##### Code and dense state
 
 - MemFold: Learning Compact Soft Memory for Long-Context Personalization via On-Policy Optimization. [![arXiv 2026][b-outline-arxiv-2026]](https://arxiv.org/abs/2609.36435) ![M→A][b-blue-m-to-a]
+- MemOnce: A Scalable Memory Architecture for Large Language Models. [![arXiv 2026][b-outline-arxiv-2026]](https://arxiv.org/abs/2611.27973) [![Code][b-link-code-github]](https://github.com/Clare-Nie/MemOnce) [![Project][b-link-project]](https://clare-nie.github.io/MemOnce)
 - Metis: Memory Foundation Model. [![arXiv 2026][b-outline-arxiv-2026]](https://arxiv.org/abs/2607.26760) [![Code][b-link-code-github]](https://github.com/MemTensor/Metis)
 - ThinkFlow: Self-Evolving Probabilistic Latent Memory for Lifelong Conversational Agents. [![arXiv 2026][b-outline-arxiv-2026]](https://arxiv.org/abs/2609.17010)
 - What Survives When Activation Steering Is Used as Memory. [![arXiv 2026][b-outline-arxiv-2026]](https://arxiv.org/abs/2610.14958) [![Code][b-link-code-github]](https://github.com/vedant-jumle/Seahorse)
