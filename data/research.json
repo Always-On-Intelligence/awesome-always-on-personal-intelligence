@@ -10919,6 +10919,18 @@
     }
   },
   {
+    "id": "ambientauthority2026",
+    "section": "sec-8-3",
+    "group": "Keeping Self-Evolution Within the User's Bounds",
+    "title": "Learned Behavior as Ambient Authority: Confining Cross-Context Disclosure Drift in Self-Evolving LLM Agents",
+    "year": 2026,
+    "venue": "arXiv",
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.07857",
+      "code": "https://github.com/yagobski/EvoPrivacy"
+    }
+  },
+  {
     "id": "deeppersonalization2026",
     "section": "sec-6-1-2",
     "title": "Deep Personalization: Continuous Context Observation for Local Proactive Agents",

@@ -11,7 +11,7 @@
 
 <p>
   <a href="https://doi.org/10.20944/preprints202611.0793.v1"><img src="assets/badges/header-doi.svg" height="18" alt="DOI 10.20944/preprints202611.0793.v1"/></a>
-  <img src="assets/badges/header-papers.svg" height="18" alt="990 papers"/>
+  <img src="assets/badges/header-papers.svg" height="18" alt="991 papers"/>
   <a href="LICENSE"><img src="assets/badges/header-license.svg" height="18" alt="MIT License"/></a>
   <a href="https://github.com/Always-On-Intelligence/awesome-always-on-personal-intelligence/stargazers"><img src="https://img.shields.io/github/stars/Always-On-Intelligence/awesome-always-on-personal-intelligence?style=social" height="18" alt="GitHub stars"/></a>
 </p>
@@ -1597,6 +1597,7 @@ Where current always-on systems fall short, stated as open problems in four part
 - ANCHOR: An External LLM-Driven Supervisory Module Facilitating Healthy Evolution in Self-Evolving Systems. [![arXiv 2026][b-outline-arxiv-2026]](https://arxiv.org/abs/2606.06114)
 - Auditing Harness Tampering in Self-Improving Agents. [![arXiv 2026][b-outline-arxiv-2026]](https://arxiv.org/abs/2609.00069)
 - Falsifiable Release Gates for Self-Improving Systems: Standing Invariants at Scale. [![arXiv 2026][b-outline-arxiv-2026]](https://arxiv.org/abs/2607.13070)
+- Learned Behavior as Ambient Authority: Confining Cross-Context Disclosure Drift in Self-Evolving LLM Agents. [![arXiv 2026][b-outline-arxiv-2026]](https://arxiv.org/abs/2612.07857) [![Code][b-link-code-github]](https://github.com/yagobski/EvoPrivacy)
 - Library Drift: Diagnosing and Fixing a Silent Failure Mode in Self-Evolving LLM Skill Libraries. [![ICML Workshop 2026][b-gold-icml-workshop-2026]](https://arxiv.org/abs/2605.19576) [![Code][b-link-code-github]](https://github.com/amazon-science/Self-Evolving-Agents-Ratchet)
 
 #### Revising the Revision Procedure
