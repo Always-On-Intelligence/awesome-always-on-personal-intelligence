@@ -1669,5 +1669,22 @@
     ],
     "sources": [],
     "checked": "2026-12-14"
+  },
+  {
+    "id": "marrow-health",
+    "series": "Marrow Health",
+    "section": "products-digital",
+    "title": "Marrow Health",
+    "org": "Marrow Health",
+    "links": {
+      "website": "https://marrowhealthapp.com/"
+    },
+    "tags": [
+      "S→M",
+      "L2"
+    ],
+    "sources": [],
+    "checked": "2026-12-17",
+    "added": "2026-12-17"
   }
 ]
