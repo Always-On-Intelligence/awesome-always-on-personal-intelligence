@@ -11,7 +11,7 @@
 
 <p>
   <a href="https://doi.org/10.20944/preprints202611.0793.v1"><img src="assets/badges/header-doi.svg" height="18" alt="DOI 10.20944/preprints202611.0793.v1"/></a>
-  <img src="assets/badges/header-papers.svg" height="18" alt="991 papers"/>
+  <img src="assets/badges/header-papers.svg" height="18" alt="992 papers"/>
   <a href="LICENSE"><img src="assets/badges/header-license.svg" height="18" alt="MIT License"/></a>
   <a href="https://github.com/Always-On-Intelligence/awesome-always-on-personal-intelligence/stargazers"><img src="https://img.shields.io/github/stars/Always-On-Intelligence/awesome-always-on-personal-intelligence?style=social" height="18" alt="GitHub stars"/></a>
 </p>
@@ -718,6 +718,7 @@ Memory keeps what the assistant learns about the user and hands it back when a d
 - D-ACR: Dialogue-Aware Context Retrieval for Long-Term Conversational Memory. [![arXiv 2026][b-outline-arxiv-2026]](https://arxiv.org/abs/2612.01976) ![M→A][b-blue-m-to-a]
 - Defense-in-Depth for LLMs: Evaluating Memory Gates Against Activation-Induced and Memory-Induced Sycophancy. [![arXiv 2026][b-outline-arxiv-2026]](https://arxiv.org/abs/2610.07403)
 - Do Personalized LLMs Need the Whole Conversation? Matching the Full History with Only 5% of Its Text via Relevance-Filtered Context. [![arXiv 2026][b-outline-arxiv-2026]](https://arxiv.org/abs/2610.14952)
+- EviLoom: Query-Time Evidence Weaving from Multimodal Memory. [![arXiv 2026][b-outline-arxiv-2026]](https://arxiv.org/abs/2612.26268) [![Code][b-link-code-github]](https://github.com/Danielxu0208/EviLoom) ![M→A][b-blue-m-to-a]
 - FlexA-Mem: Budget-Adaptive Agentic Memory for LLM Agents. [![arXiv 2026][b-outline-arxiv-2026]](https://arxiv.org/abs/2610.33274) [![Code][b-link-code-github]](https://github.com/WujiangXu/Flex-Amem)
 - HERO: Human-profile Enhanced Retrieval Optimization Framework for Long-term Agent Memory. [![arXiv 2026][b-outline-arxiv-2026]](https://arxiv.org/abs/2608.22310)
 - InferScale: GPU-Native KV Injection for Personalized LLM Serving. [![arXiv 2026][b-outline-arxiv-2026]](https://arxiv.org/abs/2607.27090)
