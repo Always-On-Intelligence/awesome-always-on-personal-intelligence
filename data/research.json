@@ -12236,6 +12236,21 @@
     "added": "2026-12-03"
   },
   {
+    "id": "eviloom2026",
+    "section": "sec-4-3-3",
+    "group": "Retrieval",
+    "title": "EviLoom: Query-Time Evidence Weaving from Multimodal Memory",
+    "year": 2026,
+    "venue": "arXiv",
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.26268",
+      "code": "https://github.com/Danielxu0208/EviLoom"
+    },
+    "tags": [
+      "M→A"
+    ]
+  },
+  {
     "id": "retain2026",
     "section": "sec-4-3-1",
     "group": "Encoding",
