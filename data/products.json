@@ -1686,5 +1686,24 @@
     "sources": [],
     "checked": "2026-12-17",
     "added": "2026-12-17"
+  },
+  {
+    "id": "cue-by-sophon",
+    "series": "Cue by Sophon",
+    "section": "products-digital",
+    "title": "Cue by Sophon",
+    "org": "Sophon LLC",
+    "links": {
+      "website": "https://heycue.io/"
+    },
+    "tags": [
+      "S→M",
+      "L2"
+    ],
+    "sources": [
+      "https://deepmind.google/models/gemma/gemmaverse/cue-ai/"
+    ],
+    "checked": "2026-12-23",
+    "added": "2026-12-23"
   }
 ]
