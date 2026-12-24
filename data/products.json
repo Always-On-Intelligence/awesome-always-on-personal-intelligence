@@ -1705,5 +1705,23 @@
     ],
     "checked": "2026-12-23",
     "added": "2026-12-23"
+  },
+  {
+    "id": "nuttle",
+    "series": "Nuttle",
+    "section": "products-digital",
+    "title": "Nuttle",
+    "org": "Nuttle",
+    "links": {
+      "website": "https://nuttle.dev/en/"
+    },
+    "tags": [
+      "S→M",
+      "M→A",
+      "L2"
+    ],
+    "sources": [],
+    "checked": "2026-12-24",
+    "added": "2026-12-24"
   }
 ]
