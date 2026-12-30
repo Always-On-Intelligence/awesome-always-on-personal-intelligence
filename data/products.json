@@ -1741,5 +1741,24 @@
     "sources": [],
     "checked": "2026-12-28",
     "added": "2026-12-28"
+  },
+
+  {
+    "id": "notchi",
+    "series": "Notchi",
+    "section": "products-digital",
+    "title": "Notchi",
+    "org": "Notchi",
+    "links": {
+      "website": "https://notch.website"
+    },
+    "tags": [
+      "S→M",
+      "M→A",
+      "L2"
+    ],
+    "sources": [],
+    "checked": "2026-12-30",
+    "added": "2026-12-30"
   }
 ]
