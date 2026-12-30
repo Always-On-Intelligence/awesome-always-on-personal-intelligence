@@ -1723,5 +1723,23 @@
     "sources": [],
     "checked": "2026-12-24",
     "added": "2026-12-24"
+  },
+  {
+    "id": "dailyvox",
+    "series": "DailyVox",
+    "section": "products-digital",
+    "title": "DailyVox",
+    "org": "DailyVox",
+    "links": {
+      "website": "https://getdailyvox.com/"
+    },
+    "tags": [
+      "S→M",
+      "M→A",
+      "L2"
+    ],
+    "sources": [],
+    "checked": "2026-12-28",
+    "added": "2026-12-28"
   }
 ]
